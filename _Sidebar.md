@@ -1,7 +1,7 @@
 ### Contents
 ----
 #### User's manual
-* [[Trail types]] - Introductory to different trail types
+* [[Trail types]] - Information about different trail types
 * [[UI tips and tricks]] - Brief list of user interface features
 
 <br>

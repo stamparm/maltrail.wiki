@@ -1,8 +1,10 @@
-### Bad history
+### Bad history [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 blabablalbalab
 
 ### Bad reputation
 blabablalbalab
+
+### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()
 
 ### Bad service
 ### Bad WPAD
@@ -20,4 +22,4 @@ blabablalbalab
 ### Proxy
 ### Proxy changer
 ### Pushbug
-### Sinkholed
+

@@ -19,7 +19,7 @@ The *.company.example* domain is private to the organisation’s network and DNS
 
 This is dangerous because if attackers were able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own PAC file that tells browsers to use the attacker’s proxy server.
 
-Events with bad WPAD trails are pointing to events where local machine tried to contact a domain which is known to capture these kind of misbehavior.
+Events with bad WPAD trails are pointing to events where local machine tried to contact one such domain, known to capture these kind of requests.
 
 References:
 

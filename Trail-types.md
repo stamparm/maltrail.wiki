@@ -6,8 +6,11 @@ blabablalbalab
 
 ### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()
 
-### Bad service
-### Bad WPAD
+### Bad service [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Special base, which contains detection trails various sites, which are not malicious themselves, but provide various services, tools, vx-collections etc., that can be be used to compromise target system.
+
+### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Web Proxy Auto Discovery protocol (WPAD protocol) is designed to fetch a [`PAC-file` (Proxy Auto Config)](https://github.com/stamparm/maltrail/wiki/Trail-types#proxy-changer), which, in fact, is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL. 
 

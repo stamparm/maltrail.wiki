@@ -1,1 +1,1 @@
-Welcome to the maltrail wiki!
+Welcome to the Maltrail wiki-pages!

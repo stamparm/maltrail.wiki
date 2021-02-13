@@ -13,12 +13,18 @@ Special base, which contains detection trails for web-pages, which are not malic
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Web Proxy Auto Discovery protocol (WPAD protocol) is designed to fetch a [`PAC-file` (Proxy Auto Config)](https://github.com/stamparm/maltrail/wiki/Trail-types#proxy-changer), which, in fact, is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL. 
+WPAD is short for *Web Proxy Autodiscovery Protocol*, a system that makes it easy for organisations to configure the many web browsers inside their network. It allows computers to automatically discover Web proxy configurations and is primarily used in networks where clients are only allowed to communicate to the outside world through a proxy - which is the case in most enterprises.
 
-When making any request, the browser calls the `FindProxyForURL` function from the `PAC-file`, then passes the URL and the host there, and as a result expects to know which proxies to pass to this address through.
+The *.company.example* domain is private to the organisation’s network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organisation’s own DNS servers. Unfortunately it doesn’t always work out that way. If a web browser finds itself on another network, one where the DNS servers don't know how to respond to queries for *.company.example*, those queries may be escalated to public DNS servers.
 
-Initially WPAD fetches `PAC-script` by using DHCP-server option, then sends HTTP-request to `http://<address>/wpad.dat` to download it.
+This is dangerous because if attackers were able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own PAC file that tells browsers to use the attacker’s proxy server.
 
+Events with bad WPAD trails are pointing to events where local machine tried to contact a domain which is known to capture these kind of misbehavior.
+
+References:
+
+* https://www.trendmicro.com/en_us/research/16/h/badwpad-doubtful-legacy-wpad-protocol.html
+* https://nakedsecurity.sophos.com/2016/05/25/when-domain-names-attack-the-wpad-name-collision-vulnerability/
 ### TDS (e.g. BlackTDS or SutraTDS)
 ### Consonant threshold no such domain
 ### Entropy threshold no such domain

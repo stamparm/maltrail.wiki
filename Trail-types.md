@@ -9,7 +9,7 @@ blabablalbalab
 
 ### Bad service [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Special base, which contains detection trails for web-pages, which are not malicious themselves, but provide various services, tools, vx-collections etc., that can be be used to compromise target system.
+Special base, which contains detection trails for web-pages, which are not malicious themselves, but provide various services, tools, vx-collections etc., that can be used to compromise target system.
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

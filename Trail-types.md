@@ -1,8 +1,9 @@
 ### Bad history [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 blabablalbalab
 
-### Bad reputation
-blabablalbalab
+### Bad reputation [![medium](https://img.shields.io/badge/low-gray.svg)]()
+
+[AlienVault OTX](https://otx.alienvault.com/pulse/58481f9c243a9568a1266e5c/related) terminology: IP addresses, that are used to perpetrate brute rorce attacks. For example, multiple attempts on SSH break-in from some IP address or even entire subnet.
 
 ### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()
 

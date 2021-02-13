@@ -37,8 +37,7 @@ References:
 ### Potential directory traversal
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
-Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails. Detects attempts to download malicious files for
-Internet-of-Things (IOT) operation systems.
+Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
 ### Potential proxy probe
 ### Proxy

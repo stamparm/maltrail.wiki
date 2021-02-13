@@ -8,6 +8,13 @@ blabablalbalab
 
 ### Bad service
 ### Bad WPAD
+
+Web Proxy Auto Discovery protocol (WPAD protocol) is designed to fetch a [`PAC-file` (Proxy Auto Config)](https://github.com/stamparm/maltrail/wiki/Trail-types#proxy-changer), which, in fact, is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL. 
+
+When making any request, the browser calls the `FindProxyForURL` function from the `PAC-file`, then passes the URL and the host there, and as a result expects to know which proxies to pass to this address through.
+
+Initially WPAD fetches `PAC-script` by using DHCP-server option, then sends HTTP-request to `http://<address>/wpad.dat` to download it.
+
 ### TDS (e.g. BlackTDS or SutraTDS)
 ### Consonant threshold no such domain
 ### Entropy threshold no such domain
@@ -21,5 +28,10 @@ blabablalbalab
 ### Potential proxy probe
 ### Proxy
 ### Proxy changer
+
+`PAC-file` (Proxy Auto Config), which, in fact, is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL.
+
+Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad) .
+
 ### Pushbug
 

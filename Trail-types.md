@@ -41,7 +41,7 @@ References:
 
 ### Potential DNS Changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection, that tracks attempts to substitute DNS address(-es) in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) via HTTP-requests.
+Heuristic detection, that tracks attempts to substitute DNS-server address(-es) in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) via HTTP-requests.
 
 The most famous malicious campaigns, that use DNS Hijacking attacks:
 

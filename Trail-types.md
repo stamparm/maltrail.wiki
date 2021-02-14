@@ -1,5 +1,8 @@
 ### Bad history [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-blabablalbalab
+
+Related Maltrail based:
+
+- [bad_history](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/bad_history.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Bad reputation [![medium](https://img.shields.io/badge/low-gray.svg)]()
 
@@ -28,6 +31,12 @@ Related Maltrail based:
 
 - [bad_wpad](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/bad_wpad.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Related Maltrail bases:
+
+- [black_tds](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/black_tds.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+- [sutra_tds](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/sutra_tds.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

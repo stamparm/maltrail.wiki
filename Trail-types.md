@@ -12,6 +12,10 @@ IP addresses that are known to be used for perpetrating brute force attacks, web
 
 Special type of trails, containing addresses for malicious web-pages which provide various services, tools, malware collections (etc.), that can be used to compromise the local system(s).
 
+Related Maltrail bases:
+
+- [bad_service](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/bad_service.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 WPAD is short for *Web Proxy Autodiscovery Protocol*, a system that makes it easy for organisations to configure the many web browsers inside their network. It allows computers to automatically discover Web proxy configurations and is primarily used in networks where clients are only allowed to communicate to the outside world through a proxy - which is the case in most enterprises.

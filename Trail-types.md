@@ -39,6 +39,21 @@ Attacker's attempt to read arbitrary files, that are stored outside the web root
 References:
 - https://owasp.org/www-community/attacks/Path_Traversal
 
+### Potential DNS Changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection, that tracks attempts to substitute DNS address(-es) in routers, that are vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) attacks via HTTP-requests.
+
+The most famous malicious campaigns, that use DNS Hijacking attacks:
+
+- [Android RoamingMantis](https://securelist.com/roaming-mantis-uses-dns-hijacking-to-infect-android-smartphones/85178/)
+- [GhostDNS](https://blog.netlab.360.com/70-different-types-of-home-routers-all-together-100000-are-being-hijacked-by-ghostdns-en/)
+
+Related Maltrail bases:
+
+- [android_roamingmantis](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/android_roamingmantis.txt)
+- [ghostdns](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/ghostdns.txt)
+- [rogue_dns](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/rogue_dns.txt)
+
 ### Potential infection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection, that tracks attempts of multiple simultaneous connections to target IP address(-es) via specific TCP ports, which were met in security reports on various malware infections via vulnerabilities in system service ports.

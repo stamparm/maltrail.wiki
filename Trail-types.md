@@ -25,6 +25,16 @@ References:
 * https://nakedsecurity.sophos.com/2016/05/25/when-domain-names-attack-the-wpad-name-collision-vulnerability/
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Covenant is a .NET command and control framework, that aims to highlight the attack surface of .NET, make the use of offensive .NET tradecraft easier, and serve as a collaborative command and control platform for red teamers.
+
+Covenant is an ASP.NET Core, cross-platform application that includes a web-based interface that allows for multi-user collaboration.
+
+Related Maltrail bases:
+
+- [covenant](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/covenant.txt)[![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
 ### Entropy threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Excessive no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### IPinfo [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

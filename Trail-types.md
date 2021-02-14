@@ -88,4 +88,12 @@ Related Maltrail bases:
 
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+### Python BYOB [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for security researchers and developers looking to roll-up their sleeves and get some hands-on experience defending networks against a simulated botnet roll-out with realistic droppers that will test the limits of security assets capacity to defend LAN.
+
+Related Maltrail bases:
+
+- [python_blob](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/python_byob.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
 ### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()

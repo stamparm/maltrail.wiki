@@ -39,6 +39,20 @@ Attacker's attempt to read arbitrary files, that are stored outside the web root
 References:
 - https://owasp.org/www-community/attacks/Path_Traversal
 
+### Potential infection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection, that tracks attempts of multiple simultaneous connections to target IP address(-es) via specific TCP ports, which were met in security reports on various malware infections via vulnerabilities in system service ports.
+
+The most famous case was in April 2017, when ```Shadow Brokers``` hacker group released an SMB vulnerability named “EternalBlue,” which was part of [Microsoft Security Bulletin MS17-010](https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010) .
+
+[WannaCry ransomware](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/wannacry.txt) takes advantage of this vulnerability to compromise Windows machines, load malware, and propagate to other machines in a network. The attack uses SMB version 1 and TCP port 445 to propagate.
+
+References:
+
+- https://www.fireeye.com/blog/threat-research/2017/05/smb-exploited-wannacry-use-of-eternalblue.html
+
+On the other hand ```potential infection``` detection can be as a result of running a port-scanning tool inside the LAN. Security officer should investigate such case to determine if such tool is authorized to run inside the LAN.
+
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
 Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.

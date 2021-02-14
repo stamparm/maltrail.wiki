@@ -94,7 +94,7 @@ Related Matrail bases:
 
 Related Maltrail bases:
 
-- [bad_proxy] (https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/bad_proxy.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+- [bad_proxy](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/bad_proxy.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 - [proxychanger](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/proxychanger.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

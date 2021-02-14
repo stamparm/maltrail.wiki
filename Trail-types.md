@@ -50,9 +50,9 @@ The most famous malicious campaigns, that use DNS Hijacking attacks:
 
 Related Maltrail bases:
 
-- [android_roamingmantis](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/android_roamingmantis.txt)
-- [ghostdns](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/ghostdns.txt)
-- [rogue_dns](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/rogue_dns.txt)
+- [android_roamingmantis](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/android_roamingmantis.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
+- [ghostdns](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/ghostdns.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
+- [rogue_dns](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/rogue_dns.txt)[![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Potential infection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -70,7 +70,7 @@ On the other hand ```potential infection``` detection can be as a result of runn
 
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
-Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
+Auxiliary heuristic detection to [elf_gafgyt](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_gafgyt.txt) [![high](https://img.shields.io/badge/high-red.svg)]() and [elf_mirai](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_mirai.txt) [![high](https://img.shields.io/badge/high-red.svg)]() static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

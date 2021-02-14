@@ -5,8 +5,6 @@ blabablalbalab
 
 [AlienVault OTX](https://otx.alienvault.com/pulse/58481f9c243a9568a1266e5c/related) terminology: IP addresses, that are used to perpetrate brute rorce attacks. For example, multiple attempts on SSH break-in from some IP address or even entire subnet.
 
-### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()
-
 ### Bad service [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Special base, which contains detection trails for web-pages, which are not malicious themselves, but provide various services, tools, vx-collections etc., that can be used to compromise target system.
@@ -25,27 +23,28 @@ References:
 
 * https://www.trendmicro.com/en_us/research/16/h/badwpad-doubtful-legacy-wpad-protocol.html
 * https://nakedsecurity.sophos.com/2016/05/25/when-domain-names-attack-the-wpad-name-collision-vulnerability/
-### TDS (e.g. BlackTDS or SutraTDS)
-### Consonant threshold no such domain
-### Entropy threshold no such domain
-### Excessive no such domain
-### IPinfo
-### Known attacker
-### Long domain
-### Mass scanner
-### Parked site
-### Potential directory traversal
+### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Entropy threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Excessive no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### IPinfo [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Known attacker [![medium](https://img.shields.io/badge/low-gray.svg)]()
+### Long domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
+### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential directory traversal [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
 Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
-### Potential proxy probe
+### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy
-### Proxy changer
+### Proxy changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 `PAC-file` (Proxy Auto Config), which, in fact, is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL.
 
 Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad) .
 
-### Pushbug
+### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()

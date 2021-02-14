@@ -38,7 +38,7 @@ References:
 Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-### Proxy
+### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 `PAC-file` (Proxy Auto Config), which, in fact, is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL.

@@ -33,6 +33,12 @@ References:
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential directory traversal [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Attacker's attempt to read arbitrary files, that are stored outside the web root folder on the server, via web security vulnerabilities.
+
+References:
+- https://owasp.org/www-community/attacks/Path_Traversal
+
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
 Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.

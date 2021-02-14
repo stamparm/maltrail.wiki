@@ -3,11 +3,11 @@ blabablalbalab
 
 ### Bad reputation [![medium](https://img.shields.io/badge/low-gray.svg)]()
 
-[AlienVault OTX](https://otx.alienvault.com/pulse/58481f9c243a9568a1266e5c/related) terminology: IP addresses, that are used to perpetrate brute rorce attacks. For example, multiple attempts on SSH break-in from some IP address or even entire subnet.
+IP addresses that are known to be used for perpetrating brute force attacks, web attacks and any other form of unwanted behavior toward Internet exposed services.
 
 ### Bad service [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Special base, that contains detection trails for web-pages, which are not malicious themselves, but provide various services, tools, vx-collections etc., that can be used to compromise target system.
+Special type of trails, containing addresses for malicious web-pages which provide various services, tools, malware collections (etc.), that can be used to compromise the local system(s).
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

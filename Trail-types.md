@@ -7,7 +7,7 @@ blabablalbalab
 
 ### Bad service [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Special base, which contains detection trails for web-pages, which are not malicious themselves, but provide various services, tools, vx-collections etc., that can be used to compromise target system.
+Special base, that contains detection trails for web-pages, which are not malicious themselves, but provide various services, tools, vx-collections etc., that can be used to compromise target system.
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -43,7 +43,7 @@ References:
 
 Heuristic detection, that tracks attempts of multiple simultaneous connections to target IP address(-es) via specific TCP ports, which were met in security reports on various malware infections via vulnerabilities in system service ports.
 
-The most famous case was in April 2017, when ```Shadow Brokers``` hacker group released an SMB vulnerability named “EternalBlue,” which was part of [Microsoft Security Bulletin MS17-010](https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010) .
+The most famous case was in April 2017, when ```Shadow Brokers``` hacker group released an SMB vulnerability named “EternalBlue,” a part of [Microsoft Security Bulletin MS17-010](https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010) .
 
 [WannaCry ransomware](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/wannacry.txt) takes advantage of this vulnerability to compromise Windows machines, load malware, and propagate to other machines in a network. The attack uses SMB version 1 and TCP port 445 to propagate.
 

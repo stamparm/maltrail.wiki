@@ -23,6 +23,10 @@ References:
 
 * https://www.trendmicro.com/en_us/research/16/h/badwpad-doubtful-legacy-wpad-protocol.html
 * https://nakedsecurity.sophos.com/2016/05/25/when-domain-names-attack-the-wpad-name-collision-vulnerability/
+
+Related Maltrail based:
+
+- [bad_wpad](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/bad_wpad.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

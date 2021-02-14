@@ -70,7 +70,11 @@ On the other hand ```potential infection``` detection can be as a result of runn
 
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
-Auxiliary heuristic detection to [elf_gafgyt](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_gafgyt.txt) [![high](https://img.shields.io/badge/high-red.svg)]() and [elf_mirai](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_mirai.txt) [![high](https://img.shields.io/badge/high-red.svg)]() static trails. Detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
+Heuristic detection, that detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
+
+Related Matrail bases:
+- [elf_gafgyt](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_gafgyt.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
+- [elf_mirai](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_mirai.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
 
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

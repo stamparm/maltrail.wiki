@@ -35,6 +35,7 @@ Related Maltrail based:
 
 - [bad_wpad](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/bad_wpad.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+### Config File Access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -125,3 +126,5 @@ Related Maltrail bases:
 
 - [black_tds](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/black_tds.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 - [sutra_tds](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/sutra_tds.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+### Tor Exit Node [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

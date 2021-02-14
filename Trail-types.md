@@ -15,7 +15,7 @@ WPAD is short for *Web Proxy Autodiscovery Protocol*, a system that makes it eas
 
 The *.company.example* domain is private to the organisation’s network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organisation’s own DNS servers. Unfortunately it doesn’t always work out that way. If a web browser finds itself on another network, one where the DNS servers don't know how to respond to queries for *.company.example*, those queries may be escalated to public DNS servers.
 
-This is dangerous because if attackers were able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own PAC file that tells browsers to use the attacker’s proxy server.
+This is dangerous because if attackers were able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own [PAC-file](https://github.com/stamparm/maltrail/wiki/Trail-types#proxy-changer-) that tells browsers to use the attacker’s proxy server.
 
 Events with bad WPAD trails are pointing to events where local machine tried to contact one such domain, known to capture these kind of requests.
 

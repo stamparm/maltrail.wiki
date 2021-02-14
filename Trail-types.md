@@ -43,7 +43,7 @@ Auxiliary heuristic detection to **ELF_Gafgyt** and **ELF_Mirai** static trails.
 
 `PAC-file` (Proxy Auto Config), which, in fact, is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL.
 
-Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad) .
+Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad-) .
 
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

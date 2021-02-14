@@ -82,6 +82,10 @@ Related Matrail bases:
 
 `PAC-file` (Proxy Auto Config) is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL. Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad-) .
 
+Related Maltrail bases:
+
+- [proxychanger](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/proxychanger.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()

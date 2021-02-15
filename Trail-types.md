@@ -1,8 +1,6 @@
 ### Bad history [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Related Maltrail based:
-
-- [bad_history](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/bad_history.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+Domains having a bad history because of known usage for malicious purposes in past.
 
 ### Bad reputation [![medium](https://img.shields.io/badge/low-gray.svg)]()
 
@@ -11,10 +9,6 @@ IP addresses that are known to be used for perpetrating brute force attacks, web
 ### Bad service [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Special type of trails, containing addresses for malicious web-pages which provide various services, tools, malware collections (etc.), that can be used to compromise the local system(s).
-
-Related Maltrail bases:
-
-- [bad_service](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/bad_service.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -31,34 +25,38 @@ References:
 * https://www.trendmicro.com/en_us/research/16/h/badwpad-doubtful-legacy-wpad-protocol.html
 * https://nakedsecurity.sophos.com/2016/05/25/when-domain-names-attack-the-wpad-name-collision-vulnerability/
 
-Related Maltrail based:
+### Config file access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-- [bad_wpad](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/bad_wpad.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-
-### Config File Access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-
-Special case of [Potential directory traversal](https://github.com/stamparm/maltrail/wiki/Trail-types#potential-directory-traversal-) нeuristic detection, that tracks attacker's attempt to read configuration files on target system.
+Special case of [Potential directory traversal](https://github.com/stamparm/maltrail/wiki/Trail-types#potential-directory-traversal-) heuristics, that detects attacker's attempts to read configuration files on target system.
 
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Non-existing domain name having an unusually high ratio of consonants, characteristics found in malicious (e.g. DGA) domains.
+
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Covenant is a .NET command and control framework, that aims to highlight the attack surface of .NET, make the use of offensive .NET tradecraft easier, and serve as a collaborative command and control platform for red teamers.
+Covenant is a .NET C&C framework, that aims to (ab)use offensive .NET tradecraft capabilities and serve as a collaborative command and control platform for red teamers. Network security analysts should investigate similar detections and determine if such frameworks are authorized to be run inside the organizational network.
 
-Covenant is an ASP.NET Core, cross-platform application that includes a web-based interface that allows for multi-user collaboration.
+References:
 
-**Note:** Security officer should investigate case of Covenant detection to determine, if such framework is authorized to run inside the LAN.
-
-Related Maltrail bases:
-
-- [covenant](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/covenant.txt)[![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+* https://github.com/cobbr/Covenant
 
 ### Entropy threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Non-existing domain name having an unusually high entropy, characteristics found in malicious (e.g. DGA) domains.
+
 ### Excessive no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Non-existing domain name having an unusually high number of queries.
+
 ### IPinfo [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Related Maltrail bases:
+Special type of Internet services known to be (ab)used by malware for geolocating the infected victims.
 
-- [ipinfo](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/ipinfo.txt)[![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+References:
+
+* https://www.sans.org/reading-room/whitepapers/malicious/random-ip-lookups-anything-38405
+
 ### Known attacker [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Long domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
@@ -72,18 +70,12 @@ References:
 
 ### Potential DNS Changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection, that tracks attempts to substitute DNS-server address(-es) in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) via HTTP-requests.
+Heuristic detection that tracks attempts to substitute DNS-server settings in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) via HTTP-requests.
 
-The most famous malicious campaigns, that use DNS Hijacking attacks:
+References:
 
-- [Android RoamingMantis](https://securelist.com/roaming-mantis-uses-dns-hijacking-to-infect-android-smartphones/85178/)
-- [GhostDNS](https://blog.netlab.360.com/70-different-types-of-home-routers-all-together-100000-are-being-hijacked-by-ghostdns-en/)
-
-Related Maltrail bases:
-
-- [android_roamingmantis](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/android_roamingmantis.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
-- [ghostdns](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/ghostdns.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
-- [rogue_dns](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/rogue_dns.txt)[![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+- https://securelist.com/roaming-mantis-uses-dns-hijacking-to-infect-android-smartphones/85178/
+- https://blog.netlab.360.com/70-different-types-of-home-routers-all-together-100000-are-being-hijacked-by-ghostdns-en/
 
 ### Potential infection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -99,15 +91,11 @@ References:
 
 On the other hand ```potential infection``` detection can be as a result of running a port-scanning tool inside the LAN.
 
-**Note:** Security officer should investigate such case to determine if such tool is authorized to run inside the LAN.
+**Note:** Network security analysts should investigate such case to determine if such tool is authorized to run inside the LAN.
 
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
 Heuristic detection, that detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
-
-Related Matrail bases:
-- [elf_gafgyt](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_gafgyt.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
-- [elf_mirai](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/elf_mirai.txt) [![high](https://img.shields.io/badge/high-red.svg)]()
 
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
@@ -126,7 +114,7 @@ Related Maltrail bases:
 
 Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for security researchers and developers looking to roll-up their sleeves and get some hands-on experience defending networks against a simulated botnet roll-out with realistic droppers that will test the limits of security assets capacity to defend LAN.
 
-**Note:** Security officer should investigate case of Python BYOB detection to determine, if such framework is authorized to run inside the LAN.
+**Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
 
 Related Maltrail bases:
 

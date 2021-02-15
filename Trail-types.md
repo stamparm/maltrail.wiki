@@ -43,6 +43,8 @@ Covenant is a .NET command and control framework, that aims to highlight the att
 
 Covenant is an ASP.NET Core, cross-platform application that includes a web-based interface that allows for multi-user collaboration.
 
+**Note:** Security officer should investigate case of Covenant detection to determine, if such framework is authorized to run inside the LAN.
+
 Related Maltrail bases:
 
 - [covenant](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/covenant.txt)[![medium](https://img.shields.io/badge/medium-yellow.svg)]()
@@ -88,7 +90,9 @@ References:
 
 - https://www.fireeye.com/blog/threat-research/2017/05/smb-exploited-wannacry-use-of-eternalblue.html
 
-On the other hand ```potential infection``` detection can be as a result of running a port-scanning tool inside the LAN. Security officer should investigate such case to determine if such tool is authorized to run inside the LAN.
+On the other hand ```potential infection``` detection can be as a result of running a port-scanning tool inside the LAN.
+
+**Note:** Security officer should investigate such case to determine if such tool is authorized to run inside the LAN.
 
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
@@ -114,6 +118,8 @@ Related Maltrail bases:
 ### Python BYOB [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for security researchers and developers looking to roll-up their sleeves and get some hands-on experience defending networks against a simulated botnet roll-out with realistic droppers that will test the limits of security assets capacity to defend LAN.
+
+**Note:** Security officer should investigate case of Python BYOB detection to determine, if such framework is authorized to run inside the LAN.
 
 Related Maltrail bases:
 

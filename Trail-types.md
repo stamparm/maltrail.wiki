@@ -37,7 +37,7 @@ Related Maltrail based:
 
 ### Config File Access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Specaial case of [Potential directory traversal](https://github.com/stamparm/maltrail/wiki/Trail-types#potential-directory-traversal-) нeuristic detection, that tracks attacker's attempt to read configuration files on target system.
+Special case of [Potential directory traversal](https://github.com/stamparm/maltrail/wiki/Trail-types#potential-directory-traversal-) нeuristic detection, that tracks attacker's attempt to read configuration files on target system.
 
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

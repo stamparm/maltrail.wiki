@@ -36,6 +36,9 @@ Related Maltrail based:
 - [bad_wpad](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/bad_wpad.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Config File Access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Specaial case of [Potential directory traversal](https://github.com/stamparm/maltrail/wiki/Trail-types#potential-directory-traversal-) нeuristic detection, that tracks attacker's attempt to read configuration files on target system.
+
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -62,7 +65,7 @@ Related Maltrail bases:
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential directory traversal [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Attacker's attempt to read arbitrary files, that are stored outside the web root folder on the server, via web security vulnerabilities.
+Heuristic detection, that tracks attacker's attempt to read arbitrary files, that are stored outside the web root folder on the server, via web security vulnerabilities. See also [Config File Access](https://github.com/stamparm/maltrail/wiki/Trail-types#config-file-access-) chapter.
 
 References:
 - https://owasp.org/www-community/attacks/Path_Traversal

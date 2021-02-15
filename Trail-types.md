@@ -52,6 +52,10 @@ Related Maltrail bases:
 ### Entropy threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Excessive no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### IPinfo [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Related Maltrail bases:
+
+- [ipinfo](https://github.com/stamparm/maltrail/blob/master/trails/static/suspicious/ipinfo.txt)[![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Known attacker [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Long domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()

@@ -58,6 +58,13 @@ References:
 * https://www.sans.org/reading-room/whitepapers/malicious/random-ip-lookups-anything-38405
 
 ### Known attacker [![medium](https://img.shields.io/badge/low-gray.svg)]()
+
+A number of organizations maintain reputation lists of IP addresses operated by known attackers, such as spammers, malware distributors, and botnets. This solution leverages the information in these reputation lists to help you block requests from malicious IP addresses.
+
+References:
+
+- https://docs.aws.amazon.com/solutions/latest/aws-waf-security-automations/capabilities.html
+
 ### Long domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

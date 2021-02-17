@@ -205,6 +205,9 @@ References:
 
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+References:
+- https://www.indelible.global/post/pushbug-uncovering-widespread-push-notification-rfc-8030-abuse-in-the-wild
+
 ### Python BYOB [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for testing the limits of security assets capacity for local network defense.
@@ -213,5 +216,10 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 ### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+TDS (Traffic Direction System) is a specialized system used for directing victim's traffic to cash in on referrals. Problem is that those systems are often abused for malicious purposes, such as redirecting users to exploit kits (EK) or drive-by download sites.
+
+References:
+- https://www.trendmicro.es/media/misc/malware-distribution-tools-research-paper-en.pdf
 
 ### Tor exit node [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

@@ -63,7 +63,7 @@ References:
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Domain parking services offer a simple solution for domain owners to monetize their sites’ traffic through third-party advertisements. While domain parking might appear harmless at first glance, parked domains pose significant threats, as they can redirect visitors to malicious or unwanted landing pages or turn entirely malicious at any point in time.
+Domain parking services offer a simple solution for domain owners to monetize their sites’ traffic through third-party advertisements. While domain parking might appear harmless at first glance, parked domains pose significant threat, as they can redirect visitors to malicious or unwanted landing pages or turn entirely malicious at any point in time. Additionally, periodic visits to such domains could be a late sign of malware infection.
 
 References: 
 

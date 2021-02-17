@@ -156,7 +156,7 @@ References:
 
 Heuristic detection that tracks attempts of SQL injection attacks.
 
-A _SQL injection_ attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can lead to compromise of sensitive data from the database, modification of database data, execution of administration operations on the database, etc.
+_SQL injection_ attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can lead to compromise of sensitive data from the database, modification of database data, execution of administration operations on the database, etc.
 
 References:
 
@@ -166,7 +166,7 @@ References:
 
 Heuristic detection that tracks attempts of web scanning attempts.
 
-Site scanning is the initial phase of an attack on Web applications. During this phase, the attacker gathers information about the site's structure (pages, parameters, etc.) and the supporting infrastructure (operating system, databases, etc.) Additionally, target sites are scanned for known vulnerabilities in infrastructure software based on gathered information.
+_Web scan_ represents the initial phase of an attack on web applications. During this phase, the attacker gathers information about the site's structure (pages, parameters, etc.) and the supporting infrastructure (operating system, databases, etc.) Additionally, target sites are scanned for known vulnerabilities in infrastructure software based on gathered information.
 
 Reference:
 
@@ -197,7 +197,7 @@ References:
 
 Heuristic detection that tracks attempts of XXE attacks execution.
 
-An _XML External Entity (XXE)_ attack is a type of attack against an application that parses XML input. This attack occurs when XML input containing a reference to an external entity is processed by a weakly configured XML parser. This attack may lead to the disclosure of confidential data, denial of service, server side request forgery, port scanning from the perspective of the machine where the parser is located, and other system impacts.
+_XML External Entity (XXE)_ attack is a type of attack against an application that parses XML input. This attack occurs when XML input containing a reference to an external entity is processed by a weakly configured XML parser. This attack may lead to the disclosure of confidential data, denial of service, server side request forgery, port scanning from the perspective of the machine where the parser is located, and other system impacts.
 
 References:
 

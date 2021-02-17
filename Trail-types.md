@@ -133,6 +133,16 @@ _PHP Object Injection_ is an application level vulnerability that could allow an
 References:
 
 - https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection
+
+### Potential port scanning [![medium](https://img.shields.io/badge/low-gray.svg)]()
+
+Heuristic detection that tracks attempts of port scanning execution.
+
+Port scanning is one of the most popular forms of reconnaissance ahead of a hack, helping attackers determine which ports are most susceptible in a target system. Port scanning can lead to a network/system compromisation as a next step of attack.
+
+References:
+
+- https://www.datto.com/library/what-is-port-scanning
 ### Potential remote code execution [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of remote code execution attacks.

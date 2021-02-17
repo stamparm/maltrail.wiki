@@ -110,6 +110,14 @@ Heuristic detection, that detects attempts to download malicious files for Inter
 ### Potential remote code execution [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential SQL injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential web scan [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of web scans execution.
+
+Site scanning/probing is the initial phase of any attack on Web applications. During this phase, the attacker gathers information about the structure of the Web application (pages, parameters, etc.) and the supporting infrastructure (operating system, databases, etc.). Target Web sites are scanned for known vulnerabilities in infrastructure software (such as IIS) as well as unknown vulnerabilities in the custom code developed for the specific target application.
+
+Reference:
+
+- https://www.imperva.com/learn/application-security/site-scanning-probing/
 ### Potential XML injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of XML attack execution.

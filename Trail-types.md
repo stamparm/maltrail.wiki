@@ -112,7 +112,27 @@ Heuristic detection, that detects attempts to download malicious files for Inter
 ### Potential web scan [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential XML injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential XSS injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of XSS attack execution.
+
+_Cross-Site Scripting (XSS)_ attacks are a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user. Flaws that allow these attacks to succeed are quite widespread and occur anywhere a web application uses input from a user within the output it generates without validating or encoding it.
+
+An attacker can use XSS to send a malicious script to an unsuspecting user. The end user’s browser has no way to know that the script should not be trusted, and will execute the script. Because it thinks the script came from a trusted source, the malicious script can access any cookies, session tokens, or other sensitive information retained by the browser and used with that site. These scripts can even rewrite the content of the HTML page.
+
+References:
+
+- https://owasp.org/www-community/attacks/xss/
+- https://owasp.org/www-community/Types_of_Cross-Site_Scripting
+
 ### Potential XXE injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of XXE attack execution.
+
+An _XML External Entity (XXE)_ attack is a type of attack against an application that parses XML input. This attack occurs when XML input containing a reference to an external entity is processed by a weakly configured XML parser. This attack may lead to the disclosure of confidential data, denial of service, server side request forgery, port scanning from the perspective of the machine where the parser is located, and other system impacts.
+
+References:
+
+- https://owasp.org/www-community/vulnerabilities/XML_External_Entity_(XXE)_Processing
 
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

@@ -31,7 +31,7 @@ Special case of [Potential directory traversal](https://github.com/stamparm/malt
 
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Non-existing domain name having an unusually high ratio of consonants, characteristics found in malicious (e.g. DGA) domains.
+Contacted non-existing domain name having an unusually high ratio of consonants, characteristics found in malicious (e.g. DGA) domains.
 
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -43,11 +43,11 @@ References:
 
 ### Entropy threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Non-existing domain name having an unusually high entropy, characteristics found in malicious (e.g. DGA) domains.
+Contacted non-existing domain name having an unusually high entropy, characteristics found in malicious (e.g. DGA) domains.
 
 ### Excessive no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Non-existing domain name having an unusually high number of queries.
+Contacted non-existing domain name having an unusually high number of queries.
 
 ### IPinfo [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -59,7 +59,7 @@ References:
 
 ### Known attacker [![medium](https://img.shields.io/badge/low-gray.svg)]()
 
-A number of organizations maintain reputation lists of IP addresses operated by known attackers, such as spammers, malware distributors, and botnets. This solution leverages the information in these reputation lists to help you block requests from malicious IP addresses.
+A number of organizations maintain reputation lists of IP addresses operated by known attackers, such as spammers, malware distributors, and botnets. Maltrail leverages this kind of information from multiple reputation lists to help you identify requests from such malicious IP addresses.
 
 References:
 
@@ -70,9 +70,7 @@ References:
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential data leakage [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attempts of sensitive data leakage.
-
-Data leakage is the unauthorized transmission of data from within an organization to an external destination or recipient.
+Heuristic detection that tracks attempts of sensitive data leakage, where unauthorized transmission of data occurs from within an organization to an external destination or recipient.
 
 References:
 
@@ -80,7 +78,7 @@ References:
 
 ### Potential directory traversal [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection, that tracks attacker's attempt to read arbitrary files, that are stored outside the web root folder on the server, via web security vulnerabilities. See also [Config File Access](https://github.com/stamparm/maltrail/wiki/Trail-types#config-file-access-) chapter.
+Heuristic detection that tracks attacker's attempt to read arbitrary server files, stored outside the web root folder on the server, via (unknown) web security vulnerabilities. See also [Config File Access](https://github.com/stamparm/maltrail/wiki/Trail-types#config-file-access-) chapter.
 
 References:
 - https://owasp.org/www-community/attacks/Path_Traversal
@@ -96,23 +94,18 @@ References:
 
 ### Potential infection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection, that tracks attempts of multiple simultaneous connections to target IP address(-es) via specific TCP ports, which were met in security reports on various malware infections via vulnerabilities in system service ports.
+Heuristic detection, that tracks attempts of multiple simultaneous connections to target IP address(-es) via specific TCP ports, which were met in security reports on various malware (e.g. worm) infections, via vulnerabilities in system service ports.
 
-The most famous case was in April 2017, when ```Shadow Brokers``` hacker group released an SMB vulnerability named “EternalBlue,” a part of [Microsoft Security Bulletin MS17-010](https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010) .
-
-[WannaCry ransomware](https://github.com/stamparm/maltrail/blob/master/trails/static/malware/wannacry.txt) takes advantage of this vulnerability to compromise Windows machines, load malware, and propagate to other machines in a network. The attack uses SMB version 1 and TCP port 445 to propagate.
+The most famous case was in April 2017, when ```Shadow Brokers``` hacker group released an SMB vulnerability named “EternalBlue”, described in [Microsoft Security Bulletin MS17-010](https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010) .
 
 References:
 
 - https://www.fireeye.com/blog/threat-research/2017/05/smb-exploited-wannacry-use-of-eternalblue.html
-
-On the other hand ```potential infection``` detection can be as a result of running a port-scanning tool inside the LAN.
-
-**Note:** Network security analysts should investigate such case to determine if such tool is authorized to run inside the LAN.
+- https://digital.nhs.uk/cyber-alerts/2017/cc-1411
 
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
-Heuristic detection, that detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
+Heuristic detection, that tracks attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
 ### Potential LDAP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -127,34 +120,33 @@ References:
 
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-### Proxy changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-
-`PAC-file` (Proxy Auto Config) is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL. Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad-) .
 
 ### Potential PHP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of PHP injection attacks.
 
-_PHP Object Injection_ is an application level vulnerability that could allow an attacker to perform different kinds of malicious attacks, such as Code Injection, SQL Injection, Path Traversal and Application Denial of Service, depending on the context. The vulnerability occurs when user-supplied input is not properly sanitized before being passed to the unserialize() PHP function. Since PHP allows object serialization, attackers could pass ad-hoc serialized strings to a vulnerable unserialize() call, resulting in an arbitrary PHP object(s) injection into the application scope.
+_PHP injection_ is the general term for attack types which consist of injecting arbitrary PHP code that should be executed by the vulnerable application. This type of attack exploits poor handling of untrusted data.
 
 References:
 
-- https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection
+- https://portswigger.net/kb/issues/00100c00_php-code-injection
+- https://owasp.org/www-community/attacks/Code_Injection
 
 ### Potential port scanning [![medium](https://img.shields.io/badge/low-gray.svg)]()
 
 Heuristic detection that tracks attempts of port scanning execution.
 
-Port scanning is one of the most popular forms of reconnaissance ahead of a hack, helping attackers determine which ports are most susceptible in a target system. Port scanning can lead to a network/system compromisation as a next step of attack.
+_Port scanning_ is one of the most popular forms of remote reconnaissance, helping attackers determine which server ports are available for potential compromise.
 
 References:
 
 - https://www.datto.com/library/what-is-port-scanning
+
 ### Potential remote code execution [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of remote code execution attacks.
 
-_Remote Code Evaluation (RCE)_ is a vulnerability, that can be exploited, if user input is injected into a File or a String and executed (evaluated) by the programming language's parser. Usually this behavior is not intended by the developer of the web application. A Remote Code Evaluation can lead to a full compromise of the vulnerable web application, web server or even entire target system. It is important to note that almost every programming language has code evaluation functions.
+_Remote Code Execution (RCE)_ is the general term for attack types which consist of injecting arbitrary OS code that should be executed by the vulnerable application. In case of a success, it can lead to a full compromise of the vulnerable web application, web server or even entire target system.
 
 References:
 
@@ -164,20 +156,22 @@ References:
 
 Heuristic detection that tracks attempts of SQL injection attacks.
 
-A _SQL injection_ attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can read sensitive data from the database, modify database data (Insert/Update/Delete), execute administration operations on the database (such as shutdown the DBMS), recover the content of a given file present on the DBMS file system and in some cases issue commands to the operating system. SQL injection attacks are a type of injection attack, in which SQL commands are injected into data-plane input in order to effect the execution of predefined SQL commands.
+A _SQL injection_ attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can lead to compromise of sensitive data from the database, modification of database data, execution of administration operations on the database, etc.
 
 References:
 
 - https://owasp.org/www-community/attacks/SQL_Injection
+
 ### Potential web scan [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attempts of web scans execution.
+Heuristic detection that tracks attempts of web scanning attempts.
 
-Site scanning/probing is the initial phase of any attack on Web applications. During this phase, the attacker gathers information about the structure of the Web application (pages, parameters, etc.) and the supporting infrastructure (operating system, databases, etc.). Target Web sites are scanned for known vulnerabilities in infrastructure software (such as IIS) as well as unknown vulnerabilities in the custom code developed for the specific target application.
+Site scanning is the initial phase of an attack on Web applications. During this phase, the attacker gathers information about the site's structure (pages, parameters, etc.) and the supporting infrastructure (operating system, databases, etc.) Additionally, target sites are scanned for known vulnerabilities in infrastructure software based on gathered information.
 
 Reference:
 
 - https://www.imperva.com/learn/application-security/site-scanning-probing/
+
 ### Potential XML injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of XML attacks execution.
@@ -187,13 +181,12 @@ _XML Injection_ is an attack technique used to manipulate or compromise the logi
 References:
 
 - http://projects.webappsec.org/w/page/13247004/XML%20Injection
+
 ### Potential XSS injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of XSS attack execution.
 
-_Cross-Site Scripting (XSS)_ attacks are a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user. Flaws that allow these attacks to succeed are quite widespread and occur anywhere a web application uses input from a user within the output it generates without validating or encoding it.
-
-An attacker can use XSS to send a malicious script to an unsuspecting user. The end user’s browser has no way to know that the script should not be trusted, and will execute the script. Because it thinks the script came from a trusted source, the malicious script can access any cookies, session tokens, or other sensitive information retained by the browser and used with that site. These scripts can even rewrite the content of the HTML page.
+_Cross-Site Scripting (XSS)_ attacks are a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user. Successful attack can lead to session hijacking, execution of arbitrary actions without the user's knowledge and/or stealing of any other sensitive information retained from the browser.
 
 References:
 
@@ -214,7 +207,7 @@ References:
 
 ### Python BYOB [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for security researchers and developers looking to roll-up their sleeves and get some hands-on experience defending networks against a simulated botnet roll-out with realistic droppers that will test the limits of security assets capacity to defend LAN.
+Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for testing the limits of security assets capacity for local network defense.
 
 **Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
 

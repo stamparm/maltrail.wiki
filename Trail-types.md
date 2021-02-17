@@ -62,6 +62,12 @@ References:
 ### Long domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Domain parking services offer a simple solution for domain owners to monetize their sites’ traffic through third-party advertisements. While domain parking might appear harmless at first glance, parked domains pose significant threats, as they can redirect visitors to malicious or unwanted landing pages or turn entirely malicious at any point in time.
+
+References: 
+
+- https://unit42.paloaltonetworks.com/domain-parking/
 ### Potential data leakage [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of sensitive data leakage, where unauthorized transmission of data occurs from within an organization to an external destination or recipient.

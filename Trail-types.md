@@ -226,11 +226,8 @@ References:
 
 ### Tor exit node [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Synonym: Tor exit relay. A Tor exit node is the last Tor node that traffic passes through in the Tor network before exiting onto the Internet.
-
-The Tor network provides adversaries with a multitude of source locations from which to conduct malicious activities against their targets. By ensuring that different Tor exit nodes are used, adversaries are able to make it more difficult for defenders to correlate activity (as the adversary may use thousands of different Tor exit nodes to conduct their operations), block activity (blocking individual IP addresses is ineffective when adversaries can counter the move easily), avoid takedown and other lawful mechanisms aimed at disrupting malicious activity, and create barriers to attribution.
+The Tor network provides adversaries with a multitude of source locations from which to conduct malicious activities against targets. By ensuring that different Tor exit nodes are used, adversaries are able to make it more difficult for defenders to correlate activity (as the adversary may use thousands of different Tor exit nodes to conduct their operations), block activity (blocking individual IP addresses is ineffective when adversaries can counter the move easily), avoid take-down and other lawful mechanisms aimed at disrupting malicious activity and create barriers to attribution. Maltrail detects related connection attempts based on public Tor exit/relay list.
 
 References:
 
-- https://2019.www.torproject.org/eff/tor-legal-faq.html.en
 - https://www.cyber.gov.au/acsc/view-all-content/publications/defending-against-malicious-use-tor-network

@@ -205,6 +205,8 @@ References:
 
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+Malicious campaign abusing push notifications to impact systems with malfeasant push notifications. This activity to date represents a type of social engineering, bypassing many security controls and potentially obtaining persistence by installing a service worker in the browser.
+
 References:
 - https://www.indelible.global/post/pushbug-uncovering-widespread-push-notification-rfc-8030-abuse-in-the-wild
 

@@ -111,6 +111,14 @@ Heuristic detection, that detects attempts to download malicious files for Inter
 ### Potential SQL injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential web scan [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential XML injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of XML attack execution.
+
+_XML Injection_ is an attack technique used to manipulate or compromise the logic of an XML application or service. The injection of unintended XML content and/or structures into an XML message can alter the intend logic of the application.
+
+References:
+
+- http://projects.webappsec.org/w/page/13247004/XML%20Injection
 ### Potential XSS injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of XSS attack execution.

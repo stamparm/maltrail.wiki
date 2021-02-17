@@ -61,6 +61,7 @@ References:
 ### Long domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential data leakage [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential directory traversal [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection, that tracks attacker's attempt to read arbitrary files, that are stored outside the web root folder on the server, via web security vulnerabilities. See also [Config File Access](https://github.com/stamparm/maltrail/wiki/Trail-types#config-file-access-) chapter.
@@ -68,7 +69,7 @@ Heuristic detection, that tracks attacker's attempt to read arbitrary files, tha
 References:
 - https://owasp.org/www-community/attacks/Path_Traversal
 
-### Potential DNS Changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential DNS changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts to substitute DNS-server settings in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) via HTTP-requests.
 
@@ -97,16 +98,21 @@ On the other hand ```potential infection``` detection can be as a result of runn
 
 Heuristic detection, that detects attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
+### Potential LDAP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 `PAC-file` (Proxy Auto Config) is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL. Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad-) .
 
-Related Maltrail bases:
-
-- [bad_proxy](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/bad_proxy.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-- [proxychanger](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/proxychanger.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential php injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential remote code execution [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential SQL injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential web scan [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential XML injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential XSS injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential XXE injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -116,16 +122,7 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 **Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
 
-Related Maltrail bases:
-
-- [python_blob](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/python_byob.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-
 ### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Related Maltrail bases:
-
-- [black_tds](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/black_tds.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-- [sutra_tds](https://github.com/stamparm/maltrail/blob/master/trails/static/malicious/sutra_tds.txt) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
-
-### Tor Exit Node [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Tor exit node [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

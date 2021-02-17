@@ -12,13 +12,7 @@ Special type of trails, containing addresses for malicious web-pages which provi
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-WPAD is short for *Web Proxy Autodiscovery Protocol*, a system that makes it easy for organisations to configure the many web browsers inside their network. It allows computers to automatically discover Web proxy configurations and is primarily used in networks where clients are only allowed to communicate to the outside world through a proxy - which is the case in most enterprises.
-
-The *.company.example* domain is private to the organisation’s network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organisation’s own DNS servers. Unfortunately it doesn’t always work out that way. If a web browser finds itself on another network, one where the DNS servers don't know how to respond to queries for *.company.example*, those queries may be escalated to public DNS servers.
-
-This is dangerous because if attackers were able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own [PAC-file](https://github.com/stamparm/maltrail/wiki/Trail-types#proxy-changer-) that tells browsers to use the attacker’s proxy server.
-
-Events with bad WPAD trails are pointing to events where local machine tried to contact one such domain, known to capture these kind of requests.
+_Web Proxy Autodiscovery Protocol (WPAD)_ is a system that allows computers to automatically discover Web proxy configurations inside corporate environment. The *.company.example* domain is private to the organizations network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organizations own DNS servers. If attackers are able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own [PAC-file](https://github.com/stamparm/maltrail/wiki/Trail-types#proxy-changer-) that tells browsers to use the attacker’s proxy server. Bad WPAD trails are used to detect related attempts from local network toward one of such "bad" domains.
 
 References:
 

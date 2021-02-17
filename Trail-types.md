@@ -230,21 +230,21 @@ Synonym: Tor exit relay. A Tor exit node is the last Tor node that traffic passe
 
 The Tor network provides adversaries with a multitude of source locations from which to conduct malicious activities against their targets. By ensuring that different Tor exit nodes are used, adversaries are able to make it more difficult for defenders to correlate activity (as the adversary may use thousands of different Tor exit nodes to conduct their operations), block activity (blocking individual IP addresses is ineffective when adversaries can counter the move easily), avoid takedown and other lawful mechanisms aimed at disrupting malicious activity, and create barriers to attribution.
 
-**Q1:** Should I run an exit relay from my home?
+**Q1:** Should I run an Tor exit relay from my home?
 
-**A1:** No. If law enforcement becomes interested in traffic from your exit relay, it's possible that officers will seize your computer. For that reason, it's best not to run your exit relay in your home or using your home Internet connection.
+**A1:** No. If law enforcement becomes interested in traffic from your Tor exit relay, it's possible that officers will seize your computer. For that reason, it's best not to run your Tor exit relay in your home or using your home Internet connection.
 
-Instead, consider running your exit relay in a commercial facility that is supportive of Tor. Have a separate IP address for your exit relay, and don't route your own traffic through it.
+Instead, consider running your exit relay in a commercial facility that is supportive of Tor. Have a separate IP address for your Tor exit relay, and don't route your own traffic through it.
 
-Of course, you should avoid keeping any sensitive or personal information on the computer hosting your exit relay, and you never should use that machine for any illegal purpose.
+Of course, you should avoid keeping any sensitive or personal information on the computer hosting your Tor exit relay, and you never should use that machine for any illegal purpose.
 
-**Q2:** Should I tell my ISP that I'm running an exit relay?
+**Q2:** Should I tell my ISP that I'm running an Tor exit relay?
 
-**A2:** Yes. Make sure you have a Tor-friendly ISP that knows you're running an exit relay and supports you in that goal. This will help ensure that your Internet access isn't cut off due to abuse complaints. The Tor community maintains a list of ISPs that are particularly Tor-savvy, as well as ones that aren't.
+**A2:** Yes. Make sure you have a Tor-friendly ISP that knows you're running an Tor exit relay and supports you in that goal. This will help ensure that your Internet access isn't cut off due to abuse complaints. The Tor community maintains a list of ISPs that are particularly Tor-savvy, as well as ones that aren't.
 
-**Q3:** Is it a good idea to let others know that I'm running an exit relay?
+**Q3:** Is it a good idea to let others know that I'm running an Tor exit relay?
 
-**A3:** Yes. Be as transparent as possible about the fact that you're running an exit relay. If your exit traffic draws the attention of the government or disgruntled private party, you want them to figure out quickly and easily that you are part of the Tor network and not responsible for the content. This could mean the difference between having your computer seized by law enforcement and being left alone.
+**A3:** Yes. Be as transparent as possible about the fact that you're running an Tor exit relay. If your exit traffic draws the attention of the government or disgruntled private party, you want them to figure out quickly and easily that you are part of the Tor network and not responsible for the content. This could mean the difference between having your computer seized by law enforcement and being left alone.
 
 References:
 

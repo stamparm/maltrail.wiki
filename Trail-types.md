@@ -115,8 +115,25 @@ References:
 
 `PAC-file` (Proxy Auto Config) is a JavaScript-scenario with description of the logic by which the browser will determine how to connect to the target URL. Works as a part of [Web Proxy Auto Discovery protocol](https://github.com/stamparm/maltrail/wiki/Trail-types#bad-wpad-) .
 
-### Potential php injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Potential PHP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of PHP injection attacks.
+
+_PHP Object Injection_ is an application level vulnerability that could allow an attacker to perform different kinds of malicious attacks, such as Code Injection, SQL Injection, Path Traversal and Application Denial of Service, depending on the context. The vulnerability occurs when user-supplied input is not properly sanitized before being passed to the unserialize() PHP function. Since PHP allows object serialization, attackers could pass ad-hoc serialized strings to a vulnerable unserialize() call, resulting in an arbitrary PHP object(s) injection into the application scope.
+
+References:
+
+- https://owasp.org/www-community/vulnerabilities/PHP_Object_Injection
 ### Potential remote code execution [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of remote code execution attacks.
+
+_Remote Code Evaluation (RCE)_ is a vulnerability, that can be exploited, if user input is injected into a File or a String and executed (evaluated) by the programming language's parser. Usually this behavior is not intended by the developer of the web application. A Remote Code Evaluation can lead to a full compromise of the vulnerable web application, web server or even entire target system. It is important to note that almost every programming language has code evaluation functions.
+
+References:
+
+- https://www.netsparker.com/blog/web-security/remote-code-evaluation-execution/
+
 ### Potential SQL injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of SQL injection attacks.
@@ -137,7 +154,7 @@ Reference:
 - https://www.imperva.com/learn/application-security/site-scanning-probing/
 ### Potential XML injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attempts of XML attack execution.
+Heuristic detection that tracks attempts of XML attacks execution.
 
 _XML Injection_ is an attack technique used to manipulate or compromise the logic of an XML application or service. The injection of unintended XML content and/or structures into an XML message can alter the intend logic of the application.
 
@@ -159,7 +176,7 @@ References:
 
 ### Potential XXE injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attempts of XXE attack execution.
+Heuristic detection that tracks attempts of XXE attacks execution.
 
 An _XML External Entity (XXE)_ attack is a type of attack against an application that parses XML input. This attack occurs when XML input containing a reference to an external entity is processed by a weakly configured XML parser. This attack may lead to the disclosure of confidential data, denial of service, server side request forgery, port scanning from the perspective of the machine where the parser is located, and other system impacts.
 

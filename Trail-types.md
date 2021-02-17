@@ -100,6 +100,15 @@ Heuristic detection, that detects attempts to download malicious files for Inter
 
 ### Potential LDAP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+Heuristic detection that tracks attempts of LDAP injection attacks.
+
+_LDAP Injection_ is an attack used to exploit web-based applications that construct LDAP statements based on user input. When an application fails to properly sanitize user input, it’s possible to modify LDAP statements using a local proxy. This could result in the execution of arbitrary commands such as granting permissions to unauthorized queries, and content modification inside the LDAP tree. The same advanced exploitation techniques available in SQL Injection can be similarly applied in LDAP injection.
+
+References:
+
+- https://owasp.org/www-community/attacks/LDAP_Injection
+- https://cheatsheetseries.owasp.org/cheatsheets/LDAP_Injection_Prevention_Cheat_Sheet.html
+
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Proxy changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
@@ -112,7 +121,7 @@ Heuristic detection, that detects attempts to download malicious files for Inter
 
 Heuristic detection that tracks attempts of SQL injection attacks.
 
-A SQL injection attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can read sensitive data from the database, modify database data (Insert/Update/Delete), execute administration operations on the database (such as shutdown the DBMS), recover the content of a given file present on the DBMS file system and in some cases issue commands to the operating system. SQL injection attacks are a type of injection attack, in which SQL commands are injected into data-plane input in order to effect the execution of predefined SQL commands.
+A _SQL injection_ attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can read sensitive data from the database, modify database data (Insert/Update/Delete), execute administration operations on the database (such as shutdown the DBMS), recover the content of a given file present on the DBMS file system and in some cases issue commands to the operating system. SQL injection attacks are a type of injection attack, in which SQL commands are injected into data-plane input in order to effect the execution of predefined SQL commands.
 
 References:
 

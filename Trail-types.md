@@ -62,6 +62,15 @@ References:
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Potential data leakage [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of sensitive data leakage.
+
+Data leakage is the unauthorized transmission of data from within an organization to an external destination or recipient.
+
+References:
+
+- https://www.forcepoint.com/cyber-edu/data-leakage
+
 ### Potential directory traversal [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection, that tracks attacker's attempt to read arbitrary files, that are stored outside the web root folder on the server, via web security vulnerabilities. See also [Config File Access](https://github.com/stamparm/maltrail/wiki/Trail-types#config-file-access-) chapter.

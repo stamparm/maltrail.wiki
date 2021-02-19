@@ -6,6 +6,8 @@ Here you can find the answers on the most important questions about Maltrail fun
 
 If you have question, that is not listed here, have a bug-report or you have an idea to discuss -- do not hesitate and welcome to our [Issues](https://github.com/stamparm/maltrail/issues) and [Pull requests](https://github.com/stamparm/maltrail/pulls) pages!
 
+Answers on the most frquently asked questions about Maltrail can be found on our [FAQ](https://github.com/stamparm/maltrail/wiki/FAQ) web-page.
+
 Hope, you have a pleasant and valuable experience of using Maltrail in your network environment!
 
 Maltrail's developers team wishes you to keep your traffic clean and secure!

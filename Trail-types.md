@@ -219,7 +219,14 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 **Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
 
-### Sinkholed [![high](https://img.shields.io/badge/high-red.svg)]()
+### Sinkhole [![high](https://img.shields.io/badge/high-red.svg)]()
+
+_Sinkhole_ is a name for a server used by anti-malware researchers to collect information about a botnet. It masquerades as one of the C2 (command-and-control) servers in the botnet, so that DNS requests (from compromised computers in the botnet) for related domain are re-directed to the sinkhole, where they can be further analysed by researchers.
+
+References:
+
+- https://encyclopedia.kaspersky.com/glossary/sinkhole/
+
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 TDS (Traffic Direction System) is a specialized system used for directing victim's traffic to cash in on referrals. Problem is that those systems are often abused for malicious purposes, such as redirecting users to exploit kits (EK) or drive-by download sites.

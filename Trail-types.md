@@ -61,6 +61,10 @@ References:
 
 ### Long domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
+
+Special services for periodical scanning of various resources in the Internet. They allow to assess the attack surface of services exposed on the Internet, check whether those services are affected by known vulnerabilities, or identify those that could be exploited to inadvertently participate in a denial of service attack.
+
+Legal scan-services have their own informational web-pages, where user can meet description of what this service itself, and list of IP addresses or CIDR addresses, that are pointed as the source of scanning process. Also legal scanning services provide on-demand possibility to exclude customer's network from their scans.
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Domain parking services offer a simple solution for domain owners to monetize their sites’ traffic through third-party advertisements. While domain parking might appear harmless at first glance, parked domains pose significant threat, as they can redirect visitors to malicious or unwanted landing pages or turn entirely malicious at any point in time. Additionally, periodic visits to such domains could be a late sign of malware infection.

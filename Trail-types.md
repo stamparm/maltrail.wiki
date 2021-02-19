@@ -71,6 +71,17 @@ Domain parking services offer a simple solution for domain owners to monetize th
 References: 
 
 - https://unit42.paloaltonetworks.com/domain-parking/
+
+### Port proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+_Port proxing_ (synonyms: _port forwarding_, _port mapping_) is a technique, that is used to allow external devices access to computers services on private networks. It does this by mapping an external port to an internal IP address and port.
+
+Besides of their legal using, public port mapping services are very popular in usage by some specific types of malware.
+
+References:
+
+- https://stevessmarthomeguide.com/understanding-port-forwarding/
+
 ### Potential data leakage [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of sensitive data leakage, where unauthorized transmission of data occurs from within an organization to an external destination or recipient.

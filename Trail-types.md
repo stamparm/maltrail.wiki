@@ -97,7 +97,7 @@ References:
 
 ### Potential DNS changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attempts to substitute DNS-server settings in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) via HTTP-requests.
+Heuristic detection that tracks attempts to substitute DNS-server settings in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) attacks via HTTP-requests.
 
 References:
 

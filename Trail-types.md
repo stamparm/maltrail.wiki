@@ -1,6 +1,6 @@
 ### APT unclassified [![high](https://img.shields.io/badge/high-red.svg)]()
 
-Special base for Advanced Persistent Threat (APT) attacks detection in case, when threat actor name unknown or not defined is.
+Special base for Advanced Persistent Threat (APT) attacks detection in case, when threat actor (TA) name unknown or not defined is.
 
 ### Bad history [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

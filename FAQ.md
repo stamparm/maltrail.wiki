@@ -15,7 +15,7 @@
 
 - **Q3**: How does Maltrail deal with other IDS\IPS solutions, including open-source ones?
 
-**A3**: Deals pretty good. Maltrail does not conflict with any known IDS\IPS solutions, including open-source ones. Maltrail has its own approach on malicious network traffic detection, which can either be used as dedicated solution, and simultaneously as a combo with other IDS\IPS solutions on a target system, complementing each other. Maltrail does not put **vs.**-sign here. Just a **and**-sign instead.
+**A3**: Deals pretty good. Maltrail does not conflict with any known IDS\IPS solutions, including open-source ones. Maltrail has its own approach on malicious network traffic detection, which can either be used as dedicated solution, and simultaneously as a combo with other IDS\IPS solutions on a target system, complementing each other.
 
 
 

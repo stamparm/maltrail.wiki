@@ -1,3 +1,7 @@
+### APT unclassified [![high](https://img.shields.io/badge/high-red.svg)]()
+
+Special base for Advanced Persistent Attacks (APT) detection in case, when threat actor name unknown is.
+
 ### Bad history [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Domains having a bad history because of known usage for malicious purposes in past.

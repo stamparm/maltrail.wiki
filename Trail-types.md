@@ -25,7 +25,7 @@ References:
 
 ### Browser locker [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Malicious JavaScript that disrupts regular web-browser behavior, such as preventing tab switching, closing of tabs, playing uncomfortable sounds, etc.
+Malicious JavaScript that disrupts regular web-browser work, such as preventing tab switching, closing of tabs, playing uncomfortable sounds, etc.
 
 ### Config file access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

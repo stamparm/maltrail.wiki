@@ -23,6 +23,10 @@ References:
 * https://www.trendmicro.com/en_us/research/16/h/badwpad-doubtful-legacy-wpad-protocol.html
 * https://nakedsecurity.sophos.com/2016/05/25/when-domain-names-attack-the-wpad-name-collision-vulnerability/
 
+### Browser locker [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+JavaScript, implemented in HTML-code of web-page, that blocks normal work with web-browser windows: prevents tab switching, closing tabs, playing nasty sounds, etc.
+
 ### Config file access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Special case of [Potential directory traversal](https://github.com/stamparm/maltrail/wiki/Trail-types#potential-directory-traversal-) heuristics, that detects attacker's attempts to read configuration files on target system.

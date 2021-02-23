@@ -135,6 +135,9 @@ References:
 - https://cheatsheetseries.owasp.org/cheatsheets/LDAP_Injection_Prevention_Cheat_Sheet.html
 
 ### Potential proxy probe [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks scanning attempts for finding open proxy servers.
+
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 ### Potential PHP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

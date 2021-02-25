@@ -23,6 +23,10 @@ References:
 * https://www.trendmicro.com/en_us/research/16/h/badwpad-doubtful-legacy-wpad-protocol.html
 * https://nakedsecurity.sophos.com/2016/05/25/when-domain-names-attack-the-wpad-name-collision-vulnerability/
 
+### Blockchain DNS [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Resolves domains from decentralized blockchain name systems using BDNS public web-API.
+
 ### Browser locker [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Malicious JavaScript that disrupts regular web-browser work, such as preventing tab switching, closing of tabs, playing uncomfortable sounds, etc.

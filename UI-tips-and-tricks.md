@@ -1,4 +1,4 @@
-# Tags. Creation, deletion, redaction and filtering
+## 1. Tags. Creation, deletion, redaction and filtering
 
 _Summary_: Tags mechanism allows users to define specific notes for trails to build personal filters on various detection recognision.
 
@@ -31,3 +31,11 @@ User can filter Maltrail detection list with one or several tags by clicking on 
 ![](https://user-images.githubusercontent.com/7167300/109404270-1bd0d880-796d-11eb-92e1-dffec9d1876b.jpg)
 
 Here user has clicked in series ```tag1```, ```tag2``` and ```tag_3``` respectively to build relevant filter for Maltrail detection list.
+
+## 2. Auto-refresh for Maltrail web-page
+
+User can define auto-refresh period for Maltrail web-page by adding ```/?refresh=N``` in address line of browser, where N in seconds. By default, 60 seconds is given.
+
+For example, 30 seconds if given:
+
+![](https://user-images.githubusercontent.com/7167300/109405457-55a7dc00-7979-11eb-980a-9c62f9a62cb8.png)

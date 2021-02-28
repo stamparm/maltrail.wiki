@@ -1,4 +1,4 @@
-### Setting up centralized update-server for multi-sensor Maltrail installation
+## 1. Setting up centralized update-server for multi-sensor Maltrail installation
 
 _Given:_ One system with installed Maltrail server and couple of client machines with Maltrail sensor to be run.
 

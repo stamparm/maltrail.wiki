@@ -2,6 +2,6 @@
 
 User can define auto-refresh period for Maltrail web-page by adding ```/?refresh=N``` in address line of browser, where N in seconds. By default, 60 seconds is given.
 
-For example, 30 seconds if given:
+For example, 30 seconds if given and Maltrail web-page will be automatically refreshed every 30 seconds:
 
 ![](https://user-images.githubusercontent.com/7167300/109405457-55a7dc00-7979-11eb-980a-9c62f9a62cb8.png)

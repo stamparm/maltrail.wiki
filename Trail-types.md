@@ -148,6 +148,13 @@ Heuristic detection that tracks scanning attempts for finding open proxy servers
 
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+Detection of open proxy access, based on public lists of open proxy servers. Open proxy is that configured so that anyone can use it. Such proxy servers are widely used by spammers to send spam because the proxy hides the spammer's IP address from recipients.
+
+References:
+
+- https://www.pcmag.com/encyclopedia/term/open-proxy-server
+- https://en.wikipedia.org/wiki/Open_proxy
+
 ### Potential PHP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of PHP injection attacks.

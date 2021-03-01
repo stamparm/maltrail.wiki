@@ -54,3 +54,19 @@ User can filter Maltrail detection list with one or several tags by clicking on 
 ![](https://user-images.githubusercontent.com/7167300/109404270-1bd0d880-796d-11eb-92e1-dffec9d1876b.jpg)
 
 Here user has clicked in series ```tag1```, ```tag2``` and ```tag_3``` respectively to build relevant filter for Maltrail detection list.
+
+## 3. How to report about Maltrail false positive detection
+
+In case, if you sure, that Matrail does a false positive detection, you can inform Matrail developers in several ways:
+
+1) By putting an [Issue](https://github.com/stamparm/maltrail/issues) with brief description why Maltrail detection incorrect is.
+2) By putting a [Pull request](https://github.com/stamparm/maltrail/pulls) with patch and brief description why Maltrail detection incorrect is.
+3) In Maltrail GUI right-mouse click on a respective detection line and choosing "Report false positive" option. Details will be sent to Maltrail developers for additional analysis.
+
+![](https://user-images.githubusercontent.com/7167300/109492815-33ef4780-7a94-11eb-8dd6-390964a552cb.png)
+
+## 4. How to hide threat details from Maltrail detection list
+
+In case, if you want to hide some threat in Maltrail detection list, do right-mouse click on a respective detection line and choose "Hide threat" option.
+
+![](https://user-images.githubusercontent.com/7167300/109492451-b1ff1e80-7a93-11eb-8c1e-ae667399d408.png)

@@ -25,7 +25,7 @@ _Solution:_
 
 _Summary_: Tags mechanism allows users to define specific notes for trails to build personal filters on various detection recognision.
 
-### Tag creation
+### 2.1. Tag creation
 
 _Preambule_: When creating a tag or set of tags, one should remember, that Maltrail tag mechanism supports Latin alphabet symbols and ```_``` sign only. Symbols of other alphabets and math-signs are ignored.
 
@@ -39,15 +39,16 @@ _Preambule_: When creating a tag or set of tags, one should remember, that Maltr
 - To create set of tags, do 1)-4) by number of tags you need for current trail: 
 
 ![](https://user-images.githubusercontent.com/7167300/109404506-723f1680-796f-11eb-94ca-853105f388e0.jpg)
-### Tag deletion
+
+### 2.2. Tag deletion
 
 To deletion a target tag, move mouse on it and press middle-mouse button/mouse-wheel.
 
-### Tag redaction
+### 2.3. Tag redaction
 
 Tag should be re-created only.
 
-### Tags as Filters
+### 2.4. Tags as Filters
 
 User can filter Maltrail detection list with one or several tags by clicking on respective tag in series:
 

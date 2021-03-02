@@ -25,7 +25,7 @@ _Solution:_
 
 Basicly Maltrail is designed as an Intrusion Detection System (IDS). This means, that Maltrail just detects threats only with no further actions on blocking them.
 
-Nevertheless, Maltrail provides mechanism, which allows to use Maltrail also as an Intrusion Prevention System (IPS).
+Nevertheless, Maltrail provides mechanism, which allows to use Maltrail also as an Intrusion Prevention System (IPS)
 
 In `[Server]` section of `/maltrail.conf` configuration file user can find pption `FAIL2BAN_REGEX`.
 

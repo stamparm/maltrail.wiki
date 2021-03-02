@@ -25,11 +25,12 @@ References:
 
 ### Blockchain DNS [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Resolves domains from decentralized blockchain name systems using BDNS public web-API.
+Detect DNS query resolutions through decentralized blockchain name system web APIs. This same mechanism is known to be abused by various malware families.
 
 References:
 
 * https://github.com/B-DNS/Resolver
+* https://www.virustotal.com/gui/domain/bdns.im/relations
 
 ### Browser locker [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

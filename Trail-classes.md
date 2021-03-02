@@ -29,6 +29,7 @@ Detect DNS query resolutions through decentralized blockchain name system web AP
 
 References:
 
+* https://pam2020.cs.uoregon.edu/files/slides/01_Leopard_ZhangrongHuang.pdf
 * https://github.com/B-DNS/Resolver
 * https://www.virustotal.com/gui/domain/bdns.im/relations
 

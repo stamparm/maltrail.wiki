@@ -27,6 +27,10 @@ References:
 
 Resolves domains from decentralized blockchain name systems using BDNS public web-API.
 
+References:
+
+* https://github.com/B-DNS/Resolver
+
 ### Browser locker [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Malicious JavaScript that disrupts regular web-browser work, such as preventing tab switching, closing of tabs, playing uncomfortable sounds, etc.

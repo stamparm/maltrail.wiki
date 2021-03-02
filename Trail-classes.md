@@ -16,7 +16,7 @@ Special class of trails, containing addresses for malicious web-pages which prov
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-_Web Proxy Autodiscovery Protocol (WPAD)_ is a system that allows computers to automatically discover Web proxy configurations inside corporate environment. The *.company.example* domain is private to the organizations network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organizations own DNS servers. If attackers are able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own [PAC-file](https://github.com/stamparm/maltrail/wiki/Trail-classes#proxy-changer-) that tells browsers to use the attacker’s proxy server. Bad WPAD trails are used to detect related attempts from local network toward one of such "bad" domains.
+_Web Proxy Autodiscovery Protocol (WPAD)_ is a system that allows computers to automatically discover Web proxy configurations inside corporate environment. The *.company.example* domain is private to the organizations network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organizations own DNS servers. If attackers are able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own [PAC-file](#proxy-changer-) that tells browsers to use the attacker’s proxy server. Bad WPAD trails are used to detect related attempts from local network toward one of such "bad" domains.
 
 References:
 
@@ -37,7 +37,7 @@ Malicious JavaScript that disrupts regular web-browser work, such as preventing 
 
 ### Config file access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Special case of [Potential directory traversal](https://github.com/stamparm/maltrail/wiki/Trail-classes#potential-directory-traversal-) heuristics, that detects attacker's attempts to read configuration files on target system.
+Special case of [Potential directory traversal](#potential-directory-traversal-) heuristics, that detects attacker's attempts to read configuration files on target system.
 
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -109,7 +109,7 @@ References:
 
 ### Potential directory traversal [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attacker's attempt to read arbitrary server files, stored outside the web root folder on the server, via (unknown) web security vulnerabilities. See also [Config File Access](https://github.com/stamparm/maltrail/wiki/Trail-classes#config-file-access-) chapter.
+Heuristic detection that tracks attacker's attempt to read arbitrary server files, stored outside the web root folder on the server, via (unknown) web security vulnerabilities. See also [Config File Access](#config-file-access-) chapter.
 
 References:
 - https://owasp.org/www-community/attacks/Path_Traversal

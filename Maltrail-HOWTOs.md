@@ -29,7 +29,7 @@ Nevertheless, Maltrail provides mechanism, which allows to use Maltrail also as 
 
 In `[Server]` section of `/maltrail.conf` configuration file user can find pption `FAIL2BAN_REGEX`.
 
-This option contains the regular expression (e.g. `attacker|reputation|potential[^"]*(web scan|directory traversal|injection|remote code)|spammer|mass scanner`) to be used in `/fail2ban` web calls for extraction of today's attacker source IPs.
+This option contains the regular expression (e.g. ```attacker|reputation|potential[^"]*(web scan|directory traversal|injection|remote code)|spammer|mass scanner```) to be used in `/fail2ban` web calls for extraction of today's attacker source IPs.
 
 This allows the usage of IP blocking mechanisms (e.g. `fail2ban`, `iptables` or `ipset`) by periodic pulling of blacklisted IP addresses from remote location.
 

@@ -21,13 +21,13 @@ _Solution:_
 
 ![Maltrail Centralized Update-Server](https://user-images.githubusercontent.com/7167300/108638794-ab701600-7499-11eb-9e5e-7751c73e57eb.png)
 
-## 2. Setting up Maltrail as an Intrusion Prevention System (IPS).
+## 2. Setting up Maltrail as an Intrusion Prevention System (IPS)
 
 Basicly Maltrail is designed as an Intrusion Detection System (IDS). This means, that Maltrail just detects threats only with no further actions on blocking them.
 
-Nevertheless, Maltrail provides mechanism, which allows to use Maltrail also as an Intrusion Prevention System (IPS)
+Nevertheless, Maltrail provides mechanism, which allows to use Maltrail also as an Intrusion Prevention System (IPS).
 
-In `[Server]` section of `/maltrail.conf` configuration file user can find pption `FAIL2BAN_REGEX`.
+In `[Server]` section of `/maltrail.conf` configuration file user can find option `FAIL2BAN_REGEX`.
 
 This option contains the regular expression (e.g. ```attacker|reputation|potential[^"]*(web scan|directory traversal|injection|remote code)|spammer|mass scanner```) to be used in `/fail2ban` web calls for extraction of today's attacker source IPs.
 

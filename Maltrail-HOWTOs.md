@@ -21,11 +21,39 @@ _Solution:_
 
 ![Maltrail Centralized Update-Server](https://user-images.githubusercontent.com/7167300/108638794-ab701600-7499-11eb-9e5e-7751c73e57eb.png)
 
-## 2. Tags. Creation, deletion, redaction and filtering
+## 2. Setting up Maltrail as an Intrusion Prevention System (IPS).
+
+Basicly Maltrail is designed as an Intrusion Detection System (IDS). This means, that Maltrail just detects threats only with no further actions on blocking them.
+
+Nevertheless, Maltrail provides mechanism, which allows to use Maltrail also as an Intrusion Prevention System (IPS).
+
+In `[Server]` section of `/maltrail.conf` configuration file user can find pption `FAIL2BAN_REGEX`.
+
+This option contains the regular expression (e.g. `attacker|reputation|potential[^"]*(web scan|directory traversal|injection|remote code)|spammer|mass scanner`) to be used in `/fail2ban` web calls for extraction of today's attacker source IPs.
+
+This allows the usage of IP blocking mechanisms (e.g. `fail2ban`, `iptables` or `ipset`) by periodic pulling of blacklisted IP addresses from remote location.
+
+- Example (works in Linux systems only):
+```
+#!/bin/bash
+ipset -q flush maltrail
+ipset -q create maltrail hash:net
+for ip in $(curl http://127.0.0.1:8338/fail2ban 2>/dev/null | grep -P '^[0-9.]+$'); do ipset add maltrail $ip; done
+iptables -I INPUT -m set --match-set maltrail src -j DROP
+```
+
+Save this script as, for example, as ```/opt/maltrail/maltrail-ips.sh``` and make it executable by ```chmod +x /opt/maltrail/maltrail-ips.sh``` command.
+
+Now this script should be run as a root cronjob on a minute basis:
+
+1. Open bash-shell terminal and do `sudo crontab -eu root` command.
+2. Put ```* * * * * root /opt/maltrail/maltrail-ips.sh``` and save current configuration for ```crontab``` file.
+
+## 3. Tags. Creation, deletion, redaction and filtering
 
 _Summary_: Tags mechanism allows users to define specific notes for trails to build personal filters on various detection recognision.
 
-### 2.1. Tag creation
+### 3.1. Tag creation
 
 _Preambule_: When creating a tag or set of tags, one should remember, that Maltrail tag mechanism supports Latin alphabet symbols and ```_``` sign only. Symbols of other alphabets and math-signs are ignored.
 
@@ -40,15 +68,15 @@ _Preambule_: When creating a tag or set of tags, one should remember, that Maltr
 
 ![](https://user-images.githubusercontent.com/7167300/109404506-723f1680-796f-11eb-94ca-853105f388e0.jpg)
 
-### 2.2. Tag deletion
+### 3.2. Tag deletion
 
 To deletion a target tag, move mouse on it and press middle-mouse button/mouse-wheel.
 
-### 2.3. Tag redaction
+### 3.3. Tag redaction
 
 Tag should be re-created only.
 
-### 2.4. Tags as Filters
+### 3.4. Tags as Filters
 
 User can filter Maltrail detection list with one or several tags by clicking on respective tag in series:
 
@@ -56,7 +84,7 @@ User can filter Maltrail detection list with one or several tags by clicking on 
 
 Here user has clicked in series ```tag1```, ```tag2``` and ```tag_3``` respectively to build relevant filter for Maltrail detection list.
 
-## 3. How to report about Maltrail false positive detection
+## 4. How to report about Maltrail false positive detection
 
 In case, if you sure, that Matrail does a false positive detection, you can inform Matrail developers in several ways:
 
@@ -66,7 +94,7 @@ In case, if you sure, that Matrail does a false positive detection, you can info
 
 ![](https://user-images.githubusercontent.com/7167300/109492815-33ef4780-7a94-11eb-8dd6-390964a552cb.png)
 
-## 4. How to hide threat details from Maltrail detection list
+## 5. How to hide threat details from Maltrail detection list
 
 In case, if you want to hide some threat in Maltrail detection list, do right-mouse click on a respective detection line and choose "Hide threat" option.
 

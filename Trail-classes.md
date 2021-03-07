@@ -61,6 +61,15 @@ Contacted non-existing domain name having an unusually high entropy, characteris
 
 Contacted non-existing domain name having an unusually high number of queries.
 
+### Exploit Kit [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+An _exploit kit_ (synonym: _exploit pack_) is a type of toolkit, that cybercriminals use to attack vulnerabilities in systems. So they can distribute malware or perform other malicious activities.
+
+References:
+
+- https://www.trendmicro.com/vinfo/us/security/definition/exploit-kit
+- https://www.paloaltonetworks.com/cyberpedia/what-is-an-exploit-kit
+
 ### IPinfo [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Special class of Internet services known to be (ab)used by malware for geolocating the infected victims.

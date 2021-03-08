@@ -1,6 +1,6 @@
 ## 1. Auto-refresh for Maltrail web-page
 
-User can define auto-refresh period for Maltrail web-page by adding ```/?refresh=N``` in address line of browser, where N in seconds. By default, 60 seconds is given.
+Users can define auto-refresh period for Maltrail web-page by adding ```/?refresh=N``` in the address line of the browser, where N in seconds. By default, 60 seconds is given.
 
 For example, ```/?refresh=30``` is given and Maltrail web-page will be automatically refreshed every 30 seconds:
 
@@ -8,4 +8,4 @@ For example, ```/?refresh=30``` is given and Maltrail web-page will be automatic
 
 ## 2. Table page change with keyboard
 
-By pressing left or right keys on keyboard, user can easily switch from one table page to another, without a need to use the mouse.
+By pressing left or right keys on the keyboard, users can easily switch from one table page to another, without a need to use the mouse.

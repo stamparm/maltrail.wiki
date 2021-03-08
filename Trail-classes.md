@@ -63,7 +63,7 @@ Contacted non-existing domain name having an unusually high number of queries.
 
 ### Exploit Kit [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-An _exploit kit_ (synonym: _exploit pack_) is a type of toolkit, that cybercriminals use to attack vulnerabilities in systems. So they can distribute malware or perform other malicious activities.
+An _exploit kit_ (synonym: _exploit pack_) is a type of toolkit, that cybercriminals use to attack vulnerabilities in web client systems. Their most common purpose is the (unwilling) installation of malware or potentially unwanted software.
 
 References:
 

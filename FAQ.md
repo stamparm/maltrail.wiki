@@ -13,12 +13,16 @@
 
 
 
-**Q3**: How does Maltrail deal with other IDS\IPS solutions, including open-source ones?
+**Q3**: How does Maltrail deal with other IDS/IPS solutions, including open-source ones?
 
-- **A3**: Deals pretty good. Maltrail does not conflict with any known IDS\IPS solutions, including open-source ones. Maltrail has its own approach on malicious network traffic detection, which can either be used as a dedicated solution and simultaneously as a combo with other IDS/IPS solutions on a target system, complementing each other.
+- **A3**: Deals pretty good. Maltrail does not conflict with any known IDS\IPS solutions, including open-source ones. Maltrail has its own approach to malicious network traffic detection, which can either be used as a dedicated solution and simultaneously as a combo with other IDS/IPS solutions on a target system, complementing each other.
 
 
 
 **Q4**: What OS does Maltrail support?
 
-- **A4**: Maltrail is written on Python, so easily can be ported to any OS. Currently, Maltrail works fine on various Linux systems. Also, Maltrail is ported to *BSD-like OS-es. A list of products, which use Maltrail, can be found on [Maltrail Third-party Integrations](https://github.com/stamparm/maltrail#third-party-integrations) page.
+- **A4**: Maltrail is written in Python, so it should be portable to any OS. Nevertheless, Maltrail has been originally written for Linux systems, while recently ported to *BSD systems.
+
+**Q5**: Can Maltrail be integrated into other solutions?
+
+Yes. An updated list of products, which use Maltrail, can be found on [Maltrail Third-party Integrations](https://github.com/stamparm/maltrail#third-party-integrations) page.

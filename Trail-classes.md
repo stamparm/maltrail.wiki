@@ -1,6 +1,6 @@
 ### APT unclassified [![high](https://img.shields.io/badge/high-red.svg)]()
 
-Special class of trails, containing addresses known to be used for Advanced Persistent Threat (APT) attacks, where threat actor is currently unknown.
+A special class of trails, containing addresses known to be used for Advanced Persistent Threat (APT) attacks, where threat actor is currently unknown.
 
 ### Bad history [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -12,11 +12,11 @@ IP addresses that are known to be used for perpetrating brute force attacks, web
 
 ### Bad service [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Special class of trails, containing addresses for malicious web-pages which provide various services, tools, malware collections (etc.), that can be used to compromise the local system(s).
+A special class of trails, containing addresses for malicious web-pages which provide various services, tools, malware collections (etc.), that can be used to compromise the local system(s).
 
 ### Bad WPAD [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-_Web Proxy Autodiscovery Protocol (WPAD)_ is a system that allows computers to automatically discover Web proxy configurations inside corporate environment. The *.company.example* domain is private to the organizations network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organizations own DNS servers. If attackers are able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own [PAC-file](#proxy-changer-) that tells browsers to use the attacker’s proxy server. Bad WPAD trails are used to detect related attempts from local network toward one of such "bad" domains.
+_Web Proxy Autodiscovery Protocol (WPAD)_ is a system that allows computers to automatically discover Web proxy configurations inside the corporate environment. The *.company.example* domain is private to the organization's network and DNS lookups for *\*.company.example* domains are supposed to be answered by the organization's own DNS servers. If attackers are able to purchase the domain name *.company.example* they could put up a website at *wpad.company.example* and publish their own [PAC-file](#proxy-changer-) that tells browsers to use the attacker’s proxy server. Bad WPAD trails are used to detect related attempts from local networks toward one of such "bad" domains.
 
 References:
 
@@ -39,7 +39,7 @@ Malicious JavaScript that disrupts regular web-browser work, such as preventing 
 
 ### Config file access [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Special case of [Potential directory traversal](#potential-directory-traversal-) heuristics, that detects attacker's attempts to read configuration files on target system.
+A special case of [Potential directory traversal](#potential-directory-traversal-) heuristics, that detects attacker's attempts to read configuration files on the target system.
 
 ### Consonant threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
@@ -72,7 +72,7 @@ References:
 
 ### IPinfo [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Special class of Internet services known to be (ab)used by malware for geolocating the infected victims.
+A special class of Internet services known to be (ab)used by malware for geolocating the infected victims.
 
 References:
 
@@ -92,11 +92,11 @@ Heuristic detection, that tracks attempts of DNS query requests for long-named d
 
 ### Mass scanner [![medium](https://img.shields.io/badge/low-gray.svg)]()
 
-_Mass scanners_ are special services for periodical scanning of various Internet resources. In general case they allow public access to the list of Internet exposed services, automatic checking service versions to known vulnerabilities, and identification of those that could be used for distributed denial of service attacks. It should be noted that such services usually have their own public web-pages, where organizations can apply for exclusion from the scanning process.
+_Mass scanners_ are special services for periodical scanning of various Internet resources. In the general case, they allow public access to the list of Internet exposed services, automatic checking service versions to known vulnerabilities, and identification of those that could be used for distributed denial of service attacks. It should be noted that such services usually have their own public web-pages, where organizations can apply for exclusion from the scanning process.
 
 ### Parking site [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Domain parking services offer a simple solution for domain owners to monetize their sites’ traffic through third-party advertisements. While domain parking might appear harmless at first glance, parked domains pose significant threat, as they can redirect visitors to malicious or unwanted landing pages or turn entirely malicious at any point in time. Additionally, periodic visits to such domains could be a late sign of malware infection.
+Domain parking services offer a simple solution for domain owners to monetize their sites’ traffic through third-party advertisements. While domain parking might appear harmless at first glance, parked domains pose a significant threat, as they can redirect visitors to malicious or unwanted landing pages or turn entirely malicious at any point in time. Additionally, periodic visits to such domains could be a late sign of malware infection.
 
 References: 
 
@@ -104,7 +104,7 @@ References:
 
 ### Port proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-_Port proxing_ (synonyms: _port forwarding_, _port mapping_) is a technique used for allowing external devices access to computers services inside private networks. It does this by mapping of an external (service) IP address and port to an internal IP address and port. Besides of their legal usage, these type of services are very popular in usage by some specific types of malware.
+_Port proxing_ (synonyms: _port forwarding_, _port mapping_) is a technique used for allowing external devices access to computer services inside private networks. It does this by mapping an external (service) IP address and port to an internal IP address and port. Besides their legal usage, this type of service is very popular in usage by some specific types of malware.
 
 References:
 
@@ -138,7 +138,7 @@ References:
 
 Heuristic detection, that tracks attempts of multiple simultaneous connections to target IP address(-es) via specific TCP ports, which were met in security reports on various malware (e.g. worm) infections, via vulnerabilities in system service ports.
 
-The most famous case was in April 2017, when ```Shadow Brokers``` hacker group released an SMB vulnerability named “EternalBlue”, described in [Microsoft Security Bulletin MS17-010](https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010) .
+The most famous case was in April 2017, when ```Shadow Brokers``` hacker group released an SMB vulnerability named “EternalBlue”, described in [Microsoft Security Bulletin MS17-010](https://docs.microsoft.com/en-us/security-updates/securitybulletins/2017/ms17-010).
 
 References:
 
@@ -166,7 +166,7 @@ Heuristic detection that tracks scanning attempts for finding open proxy servers
 
 ### Proxy [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Detection of open proxy access, based on public lists of open proxy servers. Open proxy is that configured so that anyone can use it. Such proxy servers are widely used by spammers to send spam because the proxy hides the spammer's IP address from recipients.
+Detection of open proxy access, based on public lists of open proxy servers. An open proxy is that configured so that anyone can use it. Such proxy servers are widely used by spammers to send spam because the proxy hides the spammer's IP address from recipients.
 
 References:
 
@@ -177,7 +177,7 @@ References:
 
 Heuristic detection that tracks attempts of PHP injection attacks.
 
-_PHP injection_ is the general term for attack types which consist of injecting arbitrary PHP code that should be executed by the vulnerable application. This type of attack exploits poor handling of untrusted data.
+_PHP injection_ is the general term for attack types which consists of injecting arbitrary PHP code that should be executed by the vulnerable application. This type of attack exploits the poor handling of untrusted data.
 
 References:
 
@@ -198,7 +198,7 @@ References:
 
 Heuristic detection that tracks attempts of remote code execution attacks.
 
-_Remote Code Execution (RCE)_ is the general term for attack types which consist of injecting arbitrary OS code that should be executed by the vulnerable application. In case of a success, it can lead to a full compromise of the vulnerable web application, web server or even entire target system.
+_Remote Code Execution (RCE)_ is the general term for attack type which consists of injecting arbitrary OS code that should be executed by the vulnerable application. In case of success, it can lead to a full compromise of the vulnerable web application, web server, or even entire target system.
 
 References:
 
@@ -208,7 +208,7 @@ References:
 
 Heuristic detection that tracks attempts of SQL injection attacks.
 
-_SQL injection_ attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploit can lead to compromise of sensitive data from the database, modification of database data, execution of administration operations on the database, etc.
+_SQL injection_ attack consists of insertion or “injection” of a SQL query via the input data from the client to the application. A successful SQL injection exploitation can lead to compromise of sensitive data from the database, modification of database data, execution of administration operations on the database, etc.
 
 References:
 
@@ -226,9 +226,9 @@ Reference:
 
 ### Potential XML injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attempts of XML attacks execution.
+Heuristic detection that tracks attempts of XML attack execution.
 
-_XML Injection_ is an attack technique used to manipulate or compromise the logic of an XML application or service. The injection of unintended XML content and/or structures into an XML message can alter the intend logic of the application.
+_XML Injection_ is an attack technique used to manipulate or compromise the logic of an XML application or service. The injection of unintended XML content and/or structures into an XML message can alter the intended logic of the application.
 
 References:
 
@@ -238,7 +238,7 @@ References:
 
 Heuristic detection that tracks attempts of XSS attack execution.
 
-_Cross-Site Scripting (XSS)_ attacks are a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser side script, to a different end user. Successful attack can lead to session hijacking, execution of arbitrary actions without the user's knowledge and/or stealing of any other sensitive information retained from the browser.
+_Cross-Site Scripting (XSS)_ attacks are a type of injection, in which malicious scripts are injected into otherwise benign and trusted websites. XSS attacks occur when an attacker uses a web application to send malicious code, generally in the form of a browser-side script, to a different end-user. A successful attack can lead to session hijacking, execution of arbitrary actions without the user's knowledge and/or stealing of any other sensitive information retained from the browser.
 
 References:
 
@@ -249,7 +249,7 @@ References:
 
 Heuristic detection that tracks attempts of XXE attacks execution.
 
-_XML External Entity (XXE)_ attack is a type of attack against an application that parses XML input. This attack occurs when XML input containing a reference to an external entity is processed by a weakly configured XML parser. This attack may lead to the disclosure of confidential data, denial of service, server side request forgery, port scanning from the perspective of the machine where the parser is located, and other system impacts.
+_XML External Entity (XXE)_ attack is a type of attack against an application that parses XML input. This attack occurs when XML input containing a reference to an external entity is processed by a weakly configured XML parser. This attack may lead to the disclosure of confidential data, denial of service, server-side request forgery, port scanning from the perspective of the machine where the parser is located, and other system impacts.
 
 References:
 
@@ -270,7 +270,7 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 ### Sinkhole [![high](https://img.shields.io/badge/high-red.svg)]()
 
-_Sinkhole_ is a name for a server used by anti-malware researchers to collect information about a botnet. It masquerades as one of the C2 (command-and-control) servers in the botnet, so that DNS requests (from compromised computers in the botnet) for related domain are re-directed to the sinkhole, where they can be further analysed by researchers.
+_Sinkhole_ is a name for a server used by anti-malware researchers to collect information about a botnet. It masquerades as one of the C2 (command-and-control) servers in the botnet so that DNS requests (from compromised computers in the botnet) for the related domain are re-directed to the sinkhole, where they can be further analyzed by researchers.
 
 References:
 
@@ -285,7 +285,7 @@ References:
 
 ### Tor exit node [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-The Tor network provides adversaries with a multitude of source locations from which to conduct malicious activities against targets. By ensuring that different Tor exit nodes are used, adversaries are able to make it more difficult for defenders to correlate activities, block malicious attempts and make attribution more difficult. Maltrail detects related connection attempts based on public Tor exit/relay list.
+The Tor network provides adversaries with a multitude of source locations from which to conduct malicious activities against targets. By ensuring that different Tor exit nodes are used, adversaries are able to make it more difficult for defenders to correlate activities, block malicious attempts and make attribution more difficult. Maltrail detects related connection attempts based on the public Tor exit/relay list.
 
 References:
 

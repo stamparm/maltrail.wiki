@@ -1,6 +1,3 @@
-### Maltrail FAQ-list
-
-
 **Q1**: What is Maltrail all about?
 
 - **A1**: Maltrail is a malicious traffic detection system, utilizing publicly available (black)lists containing malicious and/or generally suspicious trails, along with static trails compiled from various AV reports and custom user-defined lists.

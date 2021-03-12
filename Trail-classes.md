@@ -272,7 +272,13 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 ### Rogue DNS [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
+Detection of requests to attacker's DNS server infrastructure, imposed through the compromised network configuration (e.g. via DNS-Hijacking), redirecting regular user's network traffic to malicious sites.
+
 See also [Potential DNS Changer](https://github.com/stamparm/maltrail/wiki/Trail-classes#potential-dns-changer-).
+
+References:
+
+- https://en.wikipedia.org/wiki/DNS_hijacking
 
 ### Sinkhole [![high](https://img.shields.io/badge/high-red.svg)]()
 

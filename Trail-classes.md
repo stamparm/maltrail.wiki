@@ -282,6 +282,14 @@ References:
 
 - https://encyclopedia.kaspersky.com/glossary/sinkhole/
 
+### SocGholish  [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Framework, that uses several social engineering themes for impersonating browser updates (Chrome/Firefox), Flash Player updates, Microsoft Teams updates.
+
+References:
+
+- https://www.menlosecurity.com/blog/increase-in-attack-socgholish
+
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 TDS (Traffic Direction System) is a specialized system used for directing victim's traffic to cash in on referrals. Problem is that those systems are often abused for malicious purposes, such as redirecting users to exploit kits (EK) or drive-by download sites.

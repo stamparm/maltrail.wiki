@@ -61,7 +61,7 @@ Contacted non-existing domain name having an unusually high entropy, characteris
 
 Contacted non-existing domain name having an unusually high number of queries.
 
-### Exploit Kit [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### Exploit kit [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 An _exploit kit_ (synonym: _exploit pack_) is a type of toolkit, that cybercriminals use to attack vulnerabilities in web client systems. Their most common purpose is the (unwilling) installation of malware or potentially unwanted software.
 
@@ -128,6 +128,8 @@ References:
 ### Potential DNS changer [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts to substitute DNS-server settings in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) attacks via HTTP-requests.
+
+See also [Rogue DNS](https://github.com/stamparm/maltrail/wiki/Trail-classes/_edit#rogue-dns-) description.
 
 References:
 
@@ -267,6 +269,10 @@ References:
 Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for testing the limits of security assets capacity for local network defense.
 
 **Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
+
+### Rogue DNS [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+See also [Potential DNS Changer](https://github.com/stamparm/maltrail/wiki/Trail-classes#potential-dns-changer-).
 
 ### Sinkhole [![high](https://img.shields.io/badge/high-red.svg)]()
 

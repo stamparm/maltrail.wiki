@@ -267,11 +267,16 @@ References:
 
 - https://encyclopedia.kaspersky.com/glossary/sinkhole/
 
+### Spamtool (e.g. Alexus or XSender) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Sofware toolkit or online service that is used to send email spam or to massively send various messages to social medias.
+
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 TDS (Traffic Direction System) is a specialized system used for directing victim's traffic to cash in on referrals. Problem is that those systems are often abused for malicious purposes, such as redirecting users to exploit kits (EK) or drive-by download sites.
 
 References:
+
 - https://www.trendmicro.es/media/misc/malware-distribution-tools-research-paper-en.pdf
 
 ### Tor exit node [![medium](https://img.shields.io/badge/medium-yellow.svg)]()

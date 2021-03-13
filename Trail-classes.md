@@ -121,7 +121,7 @@ References:
 
 Heuristic detection that tracks attempts to substitute DNS-server settings in routers, vulnerable to [DNS Hijacking](https://en.wikipedia.org/wiki/DNS_hijacking) attacks via HTTP-requests.
 
-See also [Rogue DNS](https://github.com/stamparm/maltrail/wiki/Trail-classes/_edit#rogue-dns-) description.
+See also [Rogue DNS](https://github.com/stamparm/maltrail/wiki/Trail-classes#rogue-dns-) description.
 
 References:
 

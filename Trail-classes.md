@@ -253,7 +253,7 @@ References:
 
 Detection of requests to attacker's DNS server infrastructure, imposed through the compromised network configuration (e.g. via DNS-Hijacking), redirecting regular user's network traffic to malicious sites.
 
-See also [Potential DNS Changer](https://github.com/stamparm/maltrail/wiki/Trail-classes#potential-dns-changer-).
+See also [Potential DNS Changer](https://github.com/stamparm/maltrail/wiki/Trail-classes#potential-dns-changer-) description.
 
 References:
 

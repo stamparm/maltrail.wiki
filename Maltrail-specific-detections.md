@@ -28,10 +28,20 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 **Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
 
-### SocGholish  [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### SocGholish [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Framework, that uses several social engineering themes for impersonating browser updates (Chrome/Firefox), Flash Player updates, Microsoft Teams updates.
 
 References:
 
 - https://www.menlosecurity.com/blog/increase-in-attack-socgholish
+
+### Superfish [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Detection of domains and IP addresses, that are related to Lenovo laptops preinstalled adware, named as Superfish.
+
+References:
+
+- https://twitter.com/shaver/status/568216937181749248
+- https://www.myce.com/news/lenovo-laptops-come-with-preinstalled-advertisement-injecting-adware-74290/
+- https://thenextweb.com/insider/2015/02/19/lenovo-caught-installing-adware-new-computers/

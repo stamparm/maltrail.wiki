@@ -6,6 +6,15 @@ References:
 
 * https://github.com/cobbr/Covenant
 
+### DPRK SiliVaccine [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Detection of network connections for North Korea's SiliVaccine anti-virus software. Due to CheckPoint's report: "_One of several interesting factors is that a key component of SiliVaccine’s code is a 10-year-old copy of one of Trend Micro’s, a Japanese company, software components_."
+
+References:
+
+- https://research.checkpoint.com/2018/silivaccine-a-look-inside-north-koreas-anti-virus/
+- https://otx.alienvault.com/pulse/5c96b4b5fed1b34723da7b54/
+
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Malicious campaign abusing push notifications to impact systems with malfeasant push notifications. This activity to date represents a type of social engineering, bypassing many security controls and potentially obtaining persistence by installing a service worker in the browser.

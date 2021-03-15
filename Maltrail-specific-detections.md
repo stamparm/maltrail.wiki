@@ -2,7 +2,7 @@
 
 Computrace Agent is a Windows application that has two variants: a small agent and a full-size agent. The Small Agent is a piece of code that is of minimal possible size and maximum extensibility. This module is embedded into BIOS PCI Option ROM or UEFI firmware. According to the US patent 20060272020 by Absolute Software, where it is called a mini CDA (Communications Driver Agent), it was designed to check if the full-function agent is installed and functioning on the system, and if not, load the full function CDA across the Internet from the server.
 
-Potentially can be unauthorizely re-enabled, when is manually switched off by user.
+Reason for detection: Computrace Agent can potentially be unauthorizely re-enabled, when is manually switched off by user.
 
 References:
 

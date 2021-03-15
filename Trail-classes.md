@@ -269,7 +269,7 @@ References:
 
 ### Spamtool (e.g. Alexus or XSender) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Sofware toolkit or online service that is used to send email spam or to massively send various messages to social medias.
+Sofware toolkit or online service that is used to massively send email spam or messages to social media sites.
 
 ### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

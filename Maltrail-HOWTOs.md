@@ -99,3 +99,7 @@ In case, if you sure, that Matrail does a false positive detection, you can info
 In case, if you want to hide some threat in Maltrail detection list, do right-mouse click on a respective detection line and choose "Hide threat" option.
 
 ![](https://user-images.githubusercontent.com/7167300/109492451-b1ff1e80-7a93-11eb-8c1e-ae667399d408.png)
+
+To revert hidings, one should do **Tools** -> **Flush local storage** algorithm:
+
+![](https://user-images.githubusercontent.com/7167300/111150334-a254ff00-8596-11eb-88ca-4781c8cf218e.png)

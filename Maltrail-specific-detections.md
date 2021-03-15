@@ -1,8 +1,6 @@
 ### Computrace [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Computrace Agent is a Windows application that has two variants: a small agent and a full-size agent. The Small Agent is a piece of code that is of minimal possible size and maximum extensibility. This module is embedded into BIOS PCI Option ROM or UEFI firmware. According to the US patent 20060272020 by Absolute Software, where it is called a mini CDA (Communications Driver Agent), it was designed to check if the full-function agent is installed and functioning on the system, and if not, load the full function CDA across the Internet from the server.
-
-Reason for detection: Computrace Agent can potentially be unauthorizely re-enabled, when is manually switched off by user.
+If installed, in the event of a laptop being stolen, the Computrace software tracks the stolen computer and provides to authorities the information they need to get it back. The issue is that this same software can download and install unknown programs in an unauthorized manner, even if explicitly disabled by the user.
 
 References:
 
@@ -18,7 +16,7 @@ References:
 
 ### DPRK SiliVaccine [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Detection of network connections for North Korea's SiliVaccine anti-virus software. Due to CheckPoint's report: "_One of several interesting factors is that a key component of SiliVaccine’s code is a 10-year-old copy of one of Trend Micro’s, a Japanese company, software components_."
+Detection of network communication attempts for North Korea's SiliVaccine anti-virus software.
 
 References:
 
@@ -40,7 +38,7 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 ### SocGholish [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Framework, that uses several social engineering themes for impersonating browser updates (Chrome/Firefox), Flash Player updates, Microsoft Teams updates.
+Framework using several social engineering themes for impersonating browser updates (Chrome/Firefox), Flash Player updates, Microsoft Teams updates.
 
 References:
 

@@ -61,6 +61,6 @@ In case, if you want to hide some threat in Maltrail detection list, do right-mo
 
 ![](https://user-images.githubusercontent.com/7167300/109492451-b1ff1e80-7a93-11eb-8c1e-ae667399d408.png)
 
-To revert hidings, one should do **Tools** -> **Flush local storage** algorithm:
+To revert hidings, one should do **Tools** -> **Flush local storage**:
 
 ![](https://user-images.githubusercontent.com/7167300/111150334-a254ff00-8596-11eb-88ca-4781c8cf218e.png)

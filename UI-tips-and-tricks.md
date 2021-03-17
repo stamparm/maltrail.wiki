@@ -47,7 +47,7 @@ In this example, has clicked in series ```tag1```, ```tag2```, and ```tag_3``` r
 
 ## 4. Report false positive detection
 
-To report false positive detection to developers in several ways:
+To report false positive detection to developers one can do in several ways:
 
 1) By creating an [Issue](https://github.com/stamparm/maltrail/issues) with a brief description of why Maltrail detection incorrect is.
 2) By creating a [Pull request](https://github.com/stamparm/maltrail/pulls) with patch and a brief description why Maltrail detection incorrect is.

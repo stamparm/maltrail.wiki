@@ -36,6 +36,14 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 **Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
 
+### Sliver [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Sliver is an open source, cross-platform adversary simulation/red team platform, it can be used by organizations of all sizes to perform security testing.
+
+References:
+
+- https://github.com/BishopFox/sliver
+
 ### SocGholish [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Framework using several social engineering themes for impersonating browser updates (Chrome/Firefox), Flash Player updates, Microsoft Teams updates.

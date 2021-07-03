@@ -23,6 +23,14 @@ References:
 - https://research.checkpoint.com/2018/silivaccine-a-look-inside-north-koreas-anti-virus/
 - https://otx.alienvault.com/pulse/5c96b4b5fed1b34723da7b54/
 
+### Mythic [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Mythic is a collaborative, multi-platform, framework. It's designed to provide a collaborative and user friendly interface for operators, managers, and reporting throughout red teaming.
+
+References:
+
+- https://github.com/its-a-feature/Mythic
+
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Malicious campaign abusing push notifications to impact systems with malfeasant push notifications. This activity to date represents a type of social engineering, bypassing many security controls and potentially obtaining persistence by installing a service worker in the browser.

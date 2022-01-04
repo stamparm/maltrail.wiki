@@ -7,7 +7,7 @@ Maltrail uses records (trails) from its feed-based and static bases, when it par
 Here one can see detection of domain ```abbyycommunity.com``` for ```ramnit``` malware.
 Prefix in bracket signs -- ```(www).``` does mean, that Maltrail's base contains explicit record for ```abbyycommunity.com``` domain, but doesn't contain ```www.abbyycommunity.com``` record.
 
-Despite on that, detection for ```ramnit``` malware won't get lost and, if some other (preliminary unknown) domain (```somedomain.abbyycommunity.com``` or ```yet.another.domain.abbyycommunity.com```, etc) is met, Maltrail will anyway detect them as ```ramnit``` malware: ```(somedomain).abbyycommunity.com```, ```(yet.another.domain).abbyycommunity.com``` etc.
+Despite on that, detection for ```ramnit``` malware won't get lost and, if some other (preliminary unknown) domain (```somedomain.abbyycommunity.com``` or ```yet.another.domain.abbyycommunity.com```, etc) is met, Maltrail will anyway detect them as ```ramnit``` malware: ```(somedomain).abbyycommunity.com | ramnit (malware)```, ```(yet.another.domain).abbyycommunity.com | ramnit (malware)``` etc.
 
 In case, when some domain is shared by various of malware families or a new malware starts to use domain of another previous malware, it globally doesn't really matter -- this is a signal, that known malware domain is in use again. But no problem to add new explicit detection (e.g. ```some-new-malware-family.abbyycommunity.com```) for new malware family.
 

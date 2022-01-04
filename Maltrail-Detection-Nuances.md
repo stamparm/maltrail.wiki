@@ -1,11 +1,11 @@
-Maltrail uses records (trails) from its feed-based and static bases, when it parses network traffic flows. Depending on how detection trail built is (pattern), Maltrail respectively displays results, when he "recognize" malicious network traffic flows. 
+Maltrail uses records (trails) from its feed-based and static bases, when it parses network traffic flows. Depending on how detection trail (pattern) built is, Maltrail respectively displays results, when he "recognize" malicious network traffic flows. 
 
 - Example 1:
 
 ![](https://user-images.githubusercontent.com/7167300/147994394-b6f4535b-35ef-4c79-b9dd-15ba5b9c6486.png)
 
 Here one can see detection of domain ```abbyycommunity.com``` for ```ramnit``` malware.
-Prefix in bracket signs -- ```(www).``` does mean, that Maltrail's base contain explicit record for ```abbyycommunity.com``` domain, but doesn't contain ```www.abbyycommunity.com``` record.
+Prefix in bracket signs -- ```(www).``` does mean, that Maltrail's base contains explicit record for ```abbyycommunity.com``` domain, but doesn't contain ```www.abbyycommunity.com``` record.
 
 Despite on that, detection for ```ramnit``` malware won't get lost and, if some other (preliminary unknown) domain (```somedomain.abbyycommunity.com``` or ```yet.another.domain.abbyycommunity.com```, etc), Maltrail will anyway detect them as ```ramnit``` malware: ```(somedomain).abbyycommunity.com```, ```(yet.another.domain).abbyycommunity.com``` etc.
 

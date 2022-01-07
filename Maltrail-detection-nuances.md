@@ -23,4 +23,4 @@ Here we have explicit detection by generic pattern -- ```/js/mage/cookies.js``` 
 
 [![high](https://img.shields.io/badge/high-red.svg)]() 1) ```(www.powersept.ie)``` domain is related to ```magentocore (malicious)``` family, but its explicit detection is currently absent in Maltrail static base. And explicit detection for ```(www.powersept.ie)``` domain should be added.
 
-[![medium](https://img.shields.io/badge/medium-yellow.svg)]() 2) ```(www.powersept.ie)``` domain is legal site, but currently compromised with ```magentocore```-related script ```/js/mage/cookies.js```. In this case it's better to inform admins, that their website compromised is. When admins clean script ```/js/mage/cookies.js``` off, Maltrail detection also will disappear.
+[![medium](https://img.shields.io/badge/medium-yellow.svg)]() 2) ```(www.powersept.ie)``` domain is legal site, but currently compromised with ```magentocore```-related script ```/js/mage/cookies.js```. In this case it's better to inform ```www.powersept.ie``` admins, that their website compromised is. When admins clean script ```/js/mage/cookies.js``` off, Maltrail detection also will disappear.

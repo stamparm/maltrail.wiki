@@ -271,7 +271,7 @@ References:
 
 Sofware toolkit or online service that is used to massively send email spam or messages to social media sites.
 
-### TDS (e.g. BlackTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+### TDS (e.g. BlackTDS, ParrotTDS or SutraTDS) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 TDS (Traffic Direction System) is a specialized system used for directing victim's traffic to cash in on referrals. Problem is that those systems are often abused for malicious purposes, such as redirecting users to exploit kits (EK) or drive-by download sites.
 

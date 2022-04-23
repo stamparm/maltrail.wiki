@@ -5,4 +5,5 @@
 * [[Specific detections]] - Information about Maltrail specific detections
 * [[Maltrail detection nuances]] - Information about Maltrail detection nuances
 * [[UI tips and tricks]] - Brief list of user interface features
+* [[CLI management for Maltrail]] - Information about CLI management for Maltrail
 * [[Miscellaneous]] - Miscellaneous HOWTOs

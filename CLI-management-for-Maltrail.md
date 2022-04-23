@@ -47,7 +47,7 @@ Most interesting parameters are:
 
 ```-q, --quiet```: in this mode sensor will supress regular output (e.g. process of fetching onilne updates/feeds).
 
-```-r```: this parameter allows to perform offline analysis of external ```.pcap``` files for matches of detection patterns for malicious entries (trails). Example of suchlike analysis can be found here.
+```-r```: this parameter allows to perform offline analysis of external ```.pcap``` files for matches of detection patterns for malicious entries (trails). Example of suchlike analysis can be found [here](https://github.com/stamparm/maltrail/wiki/Miscellaneous#2-offline-analisys-of-pcap-files).
 
 ```-p```: this parameter allows to use external plugins for sensor's work.
 

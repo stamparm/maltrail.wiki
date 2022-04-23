@@ -27,9 +27,9 @@ This script could be run as a root cronjob on a minute basis:
 2. Put ```* * * * * root /opt/maltrail/maltrail-ips.sh``` and save current configuration for ```crontab``` file.
 
 
-## 2. Offline analisys of ```.pcap``` files
+## 2. Offline analysis of ```.pcap``` files
 
-Maltrail has a fuctionality of analisys of ```.pcap``` files via sensor component.
+Maltrail has a fuctionality of analysis of ```.pcap``` files via sensor component.
 
 What is ```.pcap``` file itself?
 
@@ -61,4 +61,4 @@ As one can see, Maltrail also successfully has found all malicious signs mention
 
 * **Resume**
 
-All considered variants of displaying results of ```.pcap``` file are workable and could be applied for reditecting to external tools for futher parsing, analisys and storaging.
+All considered variants of displaying results of ```.pcap``` file are workable and could be applied for reditecting to external tools for futher parsing, analysis and storaging.

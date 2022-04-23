@@ -25,3 +25,40 @@ This script could be run as a root cronjob on a minute basis:
 
 1. Open bash-shell terminal and do `sudo crontab -eu root` command.
 2. Put ```* * * * * root /opt/maltrail/maltrail-ips.sh``` and save current configuration for ```crontab``` file.
+
+
+## 2. Offline analisys of ```.pcap``` files
+
+Maltrail has a fuctionality of analisys of ```.pcap``` files via sensor component.
+
+What is ```.pcap``` file itself?
+
+```.pcap``` file is a data file created using the software and it contains the packet data of a network (traffic, status). And this means data of any ```.pcap``` file could be checked for possible presence of malicious network traffic trails.
+
+Maltrail sensor component has special commandline parameter ```-r```, that allows to specify the path to target ```.pcapy``` file, that should be checked forpossible presence of malicious trails.
+
+For demostration purposes let's take a ```.pcap``` file, which wittingly contains ```Remcos RAT``` signs: https://www.malware-traffic-analysis.net/2017/12/22/index.html
+
+To get results of checking Maltrail is able to output them in web-GUI and/or terminal console.
+
+* **Sensor web-GUI output**
+
+a) Run ```sudo python3 --offline -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
+
+![Web-GUI output for pcap file analisys](https://user-images.githubusercontent.com/7167300/164889333-c15182d5-e610-4e7f-af35-8ea643c05396.png)
+
+As one can see, Maltrail successfully has found ```Remcos RAT``` control centre connections by its IP:port combination and dynamic DNS domain (```remcos (malware)``` verdict) and some other domains, that distribute malware (perhaps, not only ```Remcos RAT```. That's the reason of having ```generic (malware)``` verdict for them).
+
+* **Sensor terminal console output**
+
+b) Run ```sudo python3 --offline --console -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
+
+![Terminal console output for pcap file analisys](https://user-images.githubusercontent.com/7167300/164774293-8d9b2068-306c-4b28-a1bd-3e770e23afe8.png)
+
+As one can see, Maltrail also successfully has found all malicious signs mentioned above and put respective information to terminal console.
+
+**Note**: Details of CLI parameters used in this article are described in [CLI-management-for-Maltrail](https://github.com/stamparm/maltrail/wiki/CLI-management-for-Maltrail) Wiki-chapter.
+
+* **Resume**
+
+All considered variants of displaying results of ```.pcap``` file are workable and could be applied for reditecting to external tools for futher parsing, analisys and storaging.

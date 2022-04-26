@@ -26,6 +26,7 @@ This script could be run as a root cronjob on a minute basis:
 1. Open bash-shell terminal and do `sudo crontab -eu root` command.
 2. Put ```* * * * * root /opt/maltrail/maltrail-ips.sh``` and save current configuration for ```crontab``` file.
 
+```systemd-way``` for ```/opt/maltrail/maltrail-ips.sh``` to periodacal run described [here](https://github.com/MikhailKasimov/systemd-based-maltrail-ips-mechanism).
 
 ## 2. Offline analysis of ```.pcap``` files
 

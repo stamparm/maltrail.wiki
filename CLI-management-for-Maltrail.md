@@ -49,7 +49,7 @@ Most interesting parameters are:
 
 ```-r```: this parameter allows to perform offline analysis of external ```.pcap``` files for matches of detection patterns for malicious entries (trails). Example of suchlike analysis can be found [here](https://github.com/stamparm/maltrail/wiki/Miscellaneous#2-offline-analisys-of-pcap-files).
 
-```-p```: this parameter allows to use external plugins for sensor's work.
+```-p```: this parameter allows to use external plugins for sensor's work. Plugins are avaliable in ```/maltrail/tree/master/plugins```.
 
 ```-c```, that allows to define path to ```maltrail.conf``` configuration file, if it is not by its default place (Maltrail directory).
 

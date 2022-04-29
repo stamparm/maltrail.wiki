@@ -51,6 +51,8 @@ Most interesting parameters are:
 
 ```-p```: this parameter allows to use external plugins for sensor's work. Plugins are avaliable in ```/maltrail/tree/master/plugins```.
 
+- Example of applying Maltrail's ```strings``` plugin in real time : https://twitter.com/seguridadyredes/status/1100124158384586753
+
 ```-c```, that allows to define path to ```maltrail.conf``` configuration file, if it is not by its default place (Maltrail directory).
 
 **Note**: Parameters ```-c``` , ```-p```,  ```-q, --quiet```, ```-r```, ```--console```, ```--offline``` can be use simultaneously.

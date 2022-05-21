@@ -6,6 +6,14 @@ References:
 
 - https://securelist.com/absolute-computrace-revisited/58278/
 
+### CoreImpact [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Core Impact is a penetration testing platform designed to enable security teams to conduct advanced tests with ease. Can be used in malware attacks.
+
+References:
+
+- https://blog.morphisec.com/vmware-identity-manager-attack-backdoor
+
 ### Covenant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Covenant is a .NET C&C framework, that aims to (ab)use offensive .NET tradecraft capabilities and serve as a collaborative command and control platform for red teamers. Network security analysts should investigate similar detections and determine if such frameworks are authorized to be run inside the organizational network.

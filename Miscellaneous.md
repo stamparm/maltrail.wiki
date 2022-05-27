@@ -28,7 +28,35 @@ This script could be run as a root cronjob on a minute basis:
 
 ```systemd-way``` for periodical run of ```/opt/maltrail/maltrail-ips.sh``` described [here](https://github.com/MikhailKasimov/systemd-based-maltrail-ips-mechanism).
 
-## 2. Offline analysis of ```.pcap``` files
+## 2. Setting up centralized log-collector server for multi-sensor Maltrail installation
+
+_Given_: One system with installed Maltrail server and couple of client machines with Maltrail sensor to be run.
+
+- Maltrail server is installed on a machine with IP ```192.168.10.1```.
+- Maltrail sensors are on machines with IP ```192.168.10.2```, ```192.168.10.3``` and ```192.168.10.4``` respectively.
+
+_Task_: To build centralized log collecting from all client machines with Maltrail sensor installed to Maltrail server.
+
+_Solution_:
+
+On server side ```192.168.10.1``` do:
+
+1) In ```[Server]``` section of ```/maltrail.conf``` configuration file activate option ```UDP_PORT 8337``` by removing commenting sign ```#```.
+2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail server with ```python server.py``` command.
+
+On client side ```192.168.10.2```, ```192.168.10.3``` and ```192.168.10.4``` do:
+
+1) In ```[Sensor]``` section of ```/maltrail.conf``` configuration file activate ```LOG_SERVER 192.168.10.1:8337``` option.
+2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail sensor with ```python sensor.py``` command on each machine.
+
+![](https://user-images.githubusercontent.com/7167300/170793103-c5ecd2d8-6b74-4a8b-9eec-0dc35801c60b.png)
+
+**Note**: Please, be aware, that only one line of respective parameter works. Two and more the same parameter lines won't work:
+
+![](https://user-images.githubusercontent.com/7167300/170284830-a809111f-d4d5-4f9e-8db8-2213b1f1458e.png)
+
+
+## 3. Offline analysis of ```.pcap``` files
 
 Maltrail has a fuctionality of analysis of ```.pcap``` files via sensor component.
 

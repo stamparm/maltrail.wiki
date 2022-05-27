@@ -41,7 +41,7 @@ _Solution_:
 
 - On server side ```192.168.10.1``` do:
 
-1) In ```[Server]``` section of ```/maltrail.conf``` configuration file activate option ```UDP_PORT 8337``` by removing commenting sign ```#```.
+1) In ```[Server]``` section of ```/maltrail.conf``` configuration file activate option ```UDP_PORT 8337``` by removing commenting sign ```#``` and set default ```#UDP_ADDRESS 0.0.0.0``` parameter to ```UDP_ADDRESS 192.168.10.1```.
 2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail server with ```python server.py``` command.
 
 - On client side ```192.168.10.2```, ```192.168.10.3``` and ```192.168.10.4``` do:
@@ -49,7 +49,7 @@ _Solution_:
 1) In ```[Sensor]``` section of ```/maltrail.conf``` configuration file activate ```LOG_SERVER 192.168.10.1:8337``` option.
 2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail sensor with ```python sensor.py``` command on each machine.
 
-![](https://user-images.githubusercontent.com/7167300/170793103-c5ecd2d8-6b74-4a8b-9eec-0dc35801c60b.png)
+![](https://user-images.githubusercontent.com/7167300/170795427-8989dafc-e2f6-4923-b81c-a2f1af19d0d5.png)
 
 **Note**: Please, be aware, that only one line of respective parameter works. Two and more the same parameter lines won't work:
 

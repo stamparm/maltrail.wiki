@@ -28,7 +28,7 @@ This script could be run as a root cronjob on a minute basis:
 
 ```systemd-way``` for periodical run of ```/opt/maltrail/maltrail-ips.sh``` described [here](https://github.com/MikhailKasimov/systemd-based-maltrail-ips-mechanism).
 
-## 2. Setting up centralized log-collector server for multi-sensor Maltrail installation
+## 2. Setting up centralized Maltrail server log-collector for multi-sensor Maltrail installation
 
 _Given_: One system with installed Maltrail server and couple of client machines with Maltrail sensor to be run.
 
@@ -39,12 +39,12 @@ _Task_: To build centralized log collecting from all client machines with Maltra
 
 _Solution_:
 
-On server side ```192.168.10.1``` do:
+- On server side ```192.168.10.1``` do:
 
 1) In ```[Server]``` section of ```/maltrail.conf``` configuration file activate option ```UDP_PORT 8337``` by removing commenting sign ```#```.
 2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail server with ```python server.py``` command.
 
-On client side ```192.168.10.2```, ```192.168.10.3``` and ```192.168.10.4``` do:
+- On client side ```192.168.10.2```, ```192.168.10.3``` and ```192.168.10.4``` do:
 
 1) In ```[Sensor]``` section of ```/maltrail.conf``` configuration file activate ```LOG_SERVER 192.168.10.1:8337``` option.
 2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail sensor with ```python sensor.py``` command on each machine.

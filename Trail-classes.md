@@ -208,6 +208,16 @@ References:
 
 - https://owasp.org/www-community/attacks/SQL_Injection
 
+### Potential SSTI injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Heuristic detection that tracks attempts of SSTI injection attacks
+
+_Server-side template injection (SSTI)_ is when an attacker is able to use native template syntax to inject a malicious payload into a template, which is then executed server-side.
+
+References:
+
+- https://portswigger.net/web-security/server-side-template-injection
+
 ### Potential web scan [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Heuristic detection that tracks attempts of web scanning attempts.

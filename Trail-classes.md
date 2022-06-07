@@ -210,9 +210,9 @@ References:
 
 ### Potential SSTI injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
-Heuristic detection that tracks attempts of SSTI injection attacks
+Heuristic detection that tracks attempts of SSTI injection attacks.
 
-_Server-side template injection (SSTI)_ is when an attacker is able to use native template syntax to inject a malicious payload into a template, which is then executed server-side.
+_Server-side template injection (SSTI)_ is when an attacker is able to use native template syntax to inject a malicious payload into a template, which is then executed server-side. Template engines are designed to generate web-pages by combining fixed templates with volatile data. Server-side template injection attacks can occur when user input is concatenated directly into a template, rather than passed in as data. This allows attackers to inject arbitrary template directives in order to manipulate the template engine, often enabling them to take complete control of the server.
 
 References:
 

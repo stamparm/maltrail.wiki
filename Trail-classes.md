@@ -224,7 +224,7 @@ Heuristic detection that tracks attempts of web scanning attempts.
 
 _Web scan_ represents the initial phase of an attack on web applications. During this phase, the attacker gathers information about the site's structure (pages, parameters, etc.) and the supporting infrastructure (operating system, databases, etc.) Additionally, target sites are scanned for known vulnerabilities in infrastructure software based on gathered information.
 
-Reference:
+References:
 
 - https://www.imperva.com/learn/application-security/site-scanning-probing/
 

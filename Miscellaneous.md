@@ -51,7 +51,7 @@ _Solution_:
 
 ![](https://user-images.githubusercontent.com/7167300/170795427-8989dafc-e2f6-4923-b81c-a2f1af19d0d5.png)
 
-**Note**: Please, be aware, that only one line of respective parameter works. Two and more the same parameter lines won't work:
+**Note**: Please, be aware, that only one line of respective parameter works. Two and more lines of the same parameter won't work:
 
 ![](https://user-images.githubusercontent.com/7167300/170284830-a809111f-d4d5-4f9e-8db8-2213b1f1458e.png)
 

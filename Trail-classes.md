@@ -45,6 +45,14 @@ A special case of [Potential directory traversal](#potential-directory-traversal
 
 Contacted non-existing domain name having an unusually high ratio of consonants, characteristics found in malicious (e.g. DGA) domains.
 
+### Domain shadowing [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Domain shadowing is a subcategory of DNS hijacking attack, where attackers attempt to stay unnoticed. Cybercriminals stealthily insert subdomains under the compromised domain name. Also they keep existing records to allow the normal operation of services (websites, email servers, etc) using the compromised domain. By ensuring the undisturbed operation of existing services, the criminals make the compromise inconspicuous to the domain owners and the cleanup of malicious entries unlikely. As a result, domain shadowing provides attackers access to virtually unlimited subdomains inheriting the compromised domain’s benign reputation.
+
+References:
+
+- https://unit42.paloaltonetworks.com/domain-shadowing/
+
 ### Entropy threshold no such domain [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Contacted non-existing domain name having an unusually high entropy, characteristics found in malicious (e.g. DGA) domains.

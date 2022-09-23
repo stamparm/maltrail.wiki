@@ -24,3 +24,13 @@ Here we have explicit detection by generic pattern -- ```/js/mage/cookies.js``` 
 [![high](https://img.shields.io/badge/high-red.svg)]() 1) ```(www.powersept.ie)``` domain is related to ```magentocore (malicious)``` family, but its explicit detection is currently absent in Maltrail static base. And explicit detection for ```(www.powersept.ie)``` domain should be added.
 
 [![medium](https://img.shields.io/badge/medium-yellow.svg)]() 2) ```(www.powersept.ie)``` domain is legal site, but currently compromised with ```magentocore```-related script ```/js/mage/cookies.js```. In this case it's better to inform ```www.powersept.ie``` admins, that their website compromised is. When admins clean script ```/js/mage/cookies.js``` off, Maltrail detection will also disappear.
+
+- Example 3:
+
+Detection with ```CHECK_HOST_DOMAINS true``` option in ```[Sensor]``` of ```/maltrail.conf``` file.
+
+![](https://user-images.githubusercontent.com/7167300/191969549-a478e6b4-3b7e-44c1-9109-613f57dc8d94.jpg)
+
+When ```true``` status, this option checks values in Host header for malicious DNS trails along with standard non-HTTP checks. Can be useful, when tracking DNS-requests with non-standard ports (see picture) as the auxiliary for ```IP:port (IPORT)``` detection. Downside: this can increase the number of events in Maltrail's logs.
+
+Real case: [Customer's question on extending URL-match detection](https://github.com/stamparm/maltrail/issues/19113)

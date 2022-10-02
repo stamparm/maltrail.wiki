@@ -5,6 +5,7 @@
 * [[Specific detections]] - Information about Maltrail specific detections
 * [[Maltrail trails structure]] - Information about Maltrail trails structure
 * [[Maltrail trails base format]] - Information about Maltrail trails base format
+* [[Maltrail trails contribution]] - Information about Maltrail trails contribution
 * [[Maltrail detection nuances]] - Information about Maltrail detection nuances
 * [[UI tips and tricks]] - Brief list of user interface features
 * [[CLI management for Maltrail]] - Information about CLI management for Maltrail

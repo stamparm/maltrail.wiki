@@ -72,7 +72,7 @@ To get results of checking Maltrail is able to output them in web-GUI and/or ter
 
 * **Sensor web-GUI output**
 
-a) Run ```sudo python3 --offline -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
+a) Run ```sudo python3 sensor.py --offline -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
 
 ![Web-GUI output for pcap file analisys](https://user-images.githubusercontent.com/7167300/164889333-c15182d5-e610-4e7f-af35-8ea643c05396.png)
 
@@ -80,7 +80,7 @@ As one can see, Maltrail successfully has found ```Remcos RAT``` control centre 
 
 * **Sensor terminal console output**
 
-b) Run ```sudo python3 --offline --console -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
+b) Run ```sudo python3 sensor.py --offline --console -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
 
 ![Terminal console output for pcap file analisys](https://user-images.githubusercontent.com/7167300/164774293-8d9b2068-306c-4b28-a1bd-3e770e23afe8.png)
 

@@ -47,6 +47,14 @@ References:
 
 - https://github.com/its-a-feature/Mythic
 
+### Nighthawk [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Nighthawk is an advanced C2 framework intended for red-team operations through commercial licensing. Leaked versions of Nighthawk are being used by attributed threat actors in the wild. The tool has a robust list of configurable evasion techniques that are referenced as “opsec” functions throughout its code.
+
+References:
+
+- https://www.proofpoint.com/us/blog/threat-insight/nighthawk-and-coming-pentest-tool-likely-gain-threat-actor-notice
+
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Malicious campaign abusing push notifications to impact systems with malfeasant push notifications. This activity to date represents a type of social engineering, bypassing many security controls and potentially obtaining persistence by installing a service worker in the browser.

@@ -93,3 +93,11 @@ References:
 - https://twitter.com/shaver/status/568216937181749248
 - https://www.myce.com/news/lenovo-laptops-come-with-preinstalled-advertisement-injecting-adware-74290/
 - https://thenextweb.com/insider/2015/02/19/lenovo-caught-installing-adware-new-computers/
+
+### Viper [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Viper is a graphical intranet penetration tool, which modularizes and weaponizes the tactics and technologies commonly used in the process of Intranet penetration. It integrates basic functions such as bypass anti-virus software, intranet tunnel, file management, command line and so on.
+
+References:
+
+- https://github.com/FunnyWolf/Viper/blob/master/README_EN.md

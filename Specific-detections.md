@@ -39,6 +39,15 @@ References:
 - https://research.checkpoint.com/2018/silivaccine-a-look-inside-north-koreas-anti-virus/
 - https://otx.alienvault.com/pulse/5c96b4b5fed1b34723da7b54/
 
+### Havoc [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Havoc is the post-exploitation command-and-control (C2) framework, that is being widely used by threat actors to remotely control and monitor their malware-infected systems.
+
+References:
+
+- https://malpedia.caad.fkie.fraunhofer.de/details/win.havoc
+- https://www.criticalstart.com/new-framework-raising-havoc/
+
 ### Mythic [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Mythic is a collaborative, multi-platform, framework. It's designed to provide a collaborative and user friendly interface for operators, managers, and reporting throughout red teaming.
@@ -83,6 +92,14 @@ Framework using several social engineering themes for impersonating browser upda
 References:
 
 - https://www.menlosecurity.com/blog/increase-in-attack-socgholish
+
+### Spiderlabs Responder [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Responder is a LLMNR, NBT-NS and MDNS poisoner, with built-in HTTP/SMB/MSSQL/FTP/LDAP rogue authentication server supporting NTLMv1/NTLMv2/LMv2, Extended Security NTLMSSP and Basic HTTP authentication. Can be used to steal various credentials.
+
+References:
+
+- https://malpedia.caad.fkie.fraunhofer.de/details/py.responder
 
 ### Superfish [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

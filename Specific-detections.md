@@ -111,6 +111,14 @@ References:
 - https://www.myce.com/news/lenovo-laptops-come-with-preinstalled-advertisement-injecting-adware-74290/
 - https://thenextweb.com/insider/2015/02/19/lenovo-caught-installing-adware-new-computers/
 
+### Supershell C2 [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Supershell is a C2 remote control platform accessed through WEB services. By establishing a reverse SSH tunnel, a fully interactive shell can be obtained, and it supports multi-platform architecture payload.
+
+References:
+
+- https://github.com/tdragon6/Supershell/blob/main/README_EN.md
+
 ### Viper [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Viper is a graphical intranet penetration tool, which modularizes and weaponizes the tactics and technologies commonly used in the process of Intranet penetration. It integrates basic functions such as bypass anti-virus software, intranet tunnel, file management, command line and so on.

@@ -149,14 +149,14 @@ References:
 
 ### Potential iot-malware download [![high](https://img.shields.io/badge/high-red.svg)]()
 
-![image](https://github.com/stamparm/maltrail/assets/7167300/054a3f71-c8e2-42de-b045-015de1c08976)
+Heuristic detection, that tracks attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
+![image](https://github.com/stamparm/maltrail/assets/7167300/054a3f71-c8e2-42de-b045-015de1c08976)
 
 References:
 
 - https://twitter.com/500mk500/status/1260588201787494407
 
-Heuristic detection, that tracks attempts to download malicious files for Internet-of-Things (IOT) operation systems.
 
 ### Potential LDAP injection [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 

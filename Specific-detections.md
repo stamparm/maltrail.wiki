@@ -64,6 +64,14 @@ References:
 
 - https://www.proofpoint.com/us/blog/threat-insight/nighthawk-and-coming-pentest-tool-likely-gain-threat-actor-notice
 
+### Nimplant [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Nimplant is a cross-platform (Linux & Windows) implant written in Nim and Python languages.
+
+References:
+
+- https://github.com/chvancooten/NimPlant
+
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Malicious campaign abusing push notifications to impact systems with malfeasant push notifications. This activity to date represents a type of social engineering, bypassing many security controls and potentially obtaining persistence by installing a service worker in the browser.

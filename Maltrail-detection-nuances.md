@@ -13,6 +13,13 @@ In case, when some domain is shared by various of malware families or a new malw
 
 - Example 2:
 
+![image](https://github.com/stamparm/maltrail/assets/7167300/c331bb0e-0200-4c6f-ad51-5ae67cac9731)
+
+
+When explicit detection for malicious domain is absent, the respective malicious network connection can be caught with generic trail. That is demonstrated by real-life ```Android.Hydra``` malware case. See ```URL (type)``` column. After explicit detection for malicious domain was added, the type ```DNS (type)``` is displayed in statistics instead.
+
+- Example 3:
+
 ![](https://user-images.githubusercontent.com/7167300/147994397-aa1080da-10cd-4252-aa7a-9b375d496da1.png)
 
 Here one can see detection of generic records, that Maltrail contains in its static bases. Detection by deneric records means, that some malware-related specific pattern was matched. And Maltrail administrator should pay attention to it.

@@ -32,7 +32,7 @@ Here we have explicit detection by generic pattern -- ```/js/mage/cookies.js``` 
 
 [![medium](https://img.shields.io/badge/medium-yellow.svg)]() 2) ```(www.powersept.ie)``` domain is legal site, but currently compromised with ```magentocore```-related script ```/js/mage/cookies.js```. In this case it's better to inform ```www.powersept.ie``` admins, that their website compromised is. When admins clean script ```/js/mage/cookies.js``` off, Maltrail detection will also disappear.
 
-- Example 3:
+- Example 4:
 
 Detection with ```CHECK_HOST_DOMAINS true``` option in ```[Sensor]``` of ```/maltrail.conf``` file.
 

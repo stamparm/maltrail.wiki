@@ -55,4 +55,4 @@ Most interesting parameters are:
 
 ```-c```, that allows to define path to ```maltrail.conf``` configuration file, if it is not by its default place (Maltrail directory).
 
-**Note**: Parameters ```-c``` , ```-p```,  ```-q, --quiet```, ```-r```, ```--console```, ```--offline``` can be use simultaneously.
+**Note**: Parameters ```-c``` , ```-p```,  ```-q, --quiet```, ```-r```, ```--console```, ```--offline``` can be used simultaneously.

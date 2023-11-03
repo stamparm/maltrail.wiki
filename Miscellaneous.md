@@ -64,7 +64,7 @@ What is ```.pcap``` file itself?
 
 ```.pcap``` file is a data file created using the software and it contains the packet data of a network (traffic, status). And this means data of any ```.pcap``` file could be checked for possible presence of malicious network traffic trails.
 
-Maltrail sensor component has special commandline parameter ```-r```, that allows to specify the path to target ```.pcapy``` file, that should be checked forpossible presence of malicious trails.
+Maltrail sensor component has special commandline parameter ```-r```, that allows to specify the path to target ```.pcap``` file, that should be checked forpossible presence of malicious trails.
 
 For demostration purposes let's take a ```.pcap``` file, which wittingly contains ```Remcos RAT``` signs: https://www.malware-traffic-analysis.net/2017/12/22/index.html
 

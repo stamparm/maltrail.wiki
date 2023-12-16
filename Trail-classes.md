@@ -284,6 +284,14 @@ References:
 
 - https://en.wikipedia.org/wiki/DNS_hijacking
 
+### SDrop [![high](https://img.shields.io/badge/high-red.svg)]()
+
+Generic detection (SDrop ==> script dropper) for cases, when downloaded script payload drops another malicious file(-s) from its body.
+
+### SLoad [![high](https://img.shields.io/badge/high-red.svg)]()
+
+Generic detection (SLoad ==> script loader) for cases, when script payload is downloaded from some resource (compromised legit site or explcit malcious site).
+
 ### Sinkhole [![high](https://img.shields.io/badge/high-red.svg)]()
 
 _Sinkhole_ is a name for a server used by anti-malware researchers to collect information about a botnet. It masquerades as one of the C2 (command-and-control) servers in the botnet so that DNS requests (from compromised computers in the botnet) for the related domain are re-directed to the sinkhole, where they can be further analyzed by researchers.

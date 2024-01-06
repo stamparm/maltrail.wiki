@@ -1,3 +1,11 @@
+### Araneida [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Araneida is a scanner and dumper tool for data and pentest enthusiasts, and it's being offered for purchase on a darkweb forum. With a range of features, including an auto web crawler, an advanced SQLi scanner, an auto SQLi dumper, Adminer AFR & SSRF scanner, an RCE scanner, a config file scanner, etc. git file scanner, WordPress scanner, Drupal scanner, LFI/RFI scanner, and over 150 additional vulnerabilities derived from public CVEs and private 0-day exploits for web applications.
+
+References:
+
+- https://twitter.com/FalconFeedsio/status/1665690661377691649
+
 ### Brute Ratel C4 (BRc4) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Brute Ratel C4 (BRc4) is the newest red-teaming and adversarial attack simulation tool. It can not only emulate different stages of an attacker killchain, but also provide a systematic timeline and graph for each of the attacks executed to help the Security Operations Team validate the attacks and improve the internal defensive mechanisms. Instead, this tool is uniquely dangerous in that it was specifically designed to avoid detection by endpoint detection and response (EDR) and antivirus (AV) capabilities.

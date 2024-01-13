@@ -56,6 +56,15 @@ References:
 - https://malpedia.caad.fkie.fraunhofer.de/details/win.havoc
 - https://www.criticalstart.com/new-framework-raising-havoc/
 
+### Khepri (Khepri C2) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Khepri is a free, open source, cross platform agent and post-exploiton tool written in Golang and C++.
+
+References:
+
+- https://github.com/geemion/Khepri
+- https://www.virustotal.com/gui/file/21457a89317e4c6b8aaee5e461a6b4e444c736243d550efd0e681eda05b97007/detection
+
 ### Mythic [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Mythic is a collaborative, multi-platform, framework. It's designed to provide a collaborative and user friendly interface for operators, managers, and reporting throughout red teaming.

@@ -38,6 +38,15 @@ References:
 
 * https://github.com/cobbr/Covenant
 
+### DeimosC2 [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+DeimosC2 is a post-exploitation Command & Control (C2) tool that leverages multiple communication methods in order to control machines that have been compromised.
+
+References:
+
+- https://github.com/DeimosC2/DeimosC2
+
+
 ### DPRK SiliVaccine [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Detection of network communication attempts for North Korea's SiliVaccine anti-virus software.

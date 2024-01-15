@@ -20,6 +20,14 @@
 
 - **A4**: Maltrail is written in Python, so it should be portable to any OS. Nevertheless, Maltrail has been originally written for Linux systems, while recently ported to *BSD systems.
 
+
+
 **Q5**: Can Maltrail be integrated into other solutions?
 
 - **A5**: Yes. An updated list of products, which use Maltrail, can be found on [Maltrail Third-party Integrations](https://github.com/stamparm/maltrail#third-party-integrations) page.
+
+
+
+**Q6**: I have discovered a vulnerability in Maltrail code. How can I report about it?
+
+- **A6**: Meet the action algorithm in [Reporting Maltrail Security Vulnerability](https://github.com/stamparm/maltrail?tab=security-ov-file#reporting-maltrail-security-vulnerability) description.

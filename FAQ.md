@@ -30,4 +30,4 @@
 
 **Q6**: I have discovered a vulnerability in Maltrail code. How can I report about it?
 
-- **A6**: Meet the action algorithm in [Reporting Maltrail Security Vulnerability](https://github.com/stamparm/maltrail?tab=security-ov-file#reporting-maltrail-security-vulnerability) description.
+- **A6**: Meet the action algorithm in [Reporting Maltrail Security Vulnerability](https://github.com/stamparm/maltrail/security/policy) description.

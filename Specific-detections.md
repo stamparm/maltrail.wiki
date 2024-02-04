@@ -111,6 +111,22 @@ Python BYOB (Build Your Own Botnet) is an open-source project, that provides a l
 
 **Note:** Network security analysts should investigate similar cases to determine if such framework is authorized to run inside the organizational network.
 
+### RedGuard [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+RedGuard, a derivative tool, based on command and control (C2) front flow control technology. As cyber attacks are constantly evolving , the red and blue team exercises become progressively more complex, RedGuard is designed to provide a better C2 channel hiding solution for the red team, that provides the flow control for the C2 channel, blocks the "malicious" analysis traffic, and better completes the entire attack task. RedGuard is a C2 front flow control tool that can avoid Blue Team, AVS, EDR, Cyberspace Search Engine detects.
+
+References:
+
+- https://github.com/wikiZ/RedGuard
+
+### RedWaren [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+RedWaren is CobaltStrike Malleable Redirector. RedWarden was created to solve the problem of IR/AV/EDRs/Sandboxes evasion on the C2 redirector layer.
+
+References:
+
+- https://github.com/mgeeky/RedWarden
+
 ### Sliver [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Sliver is an open source, cross-platform adversary simulation/red team platform, it can be used by organizations of all sizes to perform security testing.

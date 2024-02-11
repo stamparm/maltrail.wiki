@@ -31,3 +31,9 @@
 **Q6**: I have discovered a vulnerability in Maltrail code. How can I report about it?
 
 - **A6**: Meet the action algorithm in [Reporting Maltrail Security Vulnerability](https://github.com/stamparm/maltrail/security/policy) description.
+
+
+
+**Q7**: I see an error message ```SystemError: PY_SSIZE_T_CLEAN macro must be defined for '#' formats```, when Maltrail sensor is getting started. How to fix it?
+
+- **A7**: Looks like use use ```pcapy``` lib instead of ```pcapy-ng``` ([Issue](https://github.com/stamparm/maltrail/issues/19242)). Using of ```pcapy``` lib instead of ```pcapy-ng``` can lead to incorrect work of Maltrail, especially on **Python 3.x** environments. Also be sure, that you use the actual version of Maltrail, downloaded from its [Git repo](https://github.com/stamparm/maltrail): actual Maltrail verions contain the handler, which should output ```[!] seems that you are not using pcapy-ng (https://pypi.org/project/pcapy-ng/)``` message to console, when sensor starts with ```pcapy``` lib instead of ```pcapy-ng```. Uninstall ```pcapy``` lib with ```pip3 uninstall pcapy``` command, install ```pcapy-ng``` lib with ```pip3 install pcapy-ng``` command and then start Maltrail sensor again. Everything should work OK now. Otherwise, put the bug-report to [Maltrail's Issue Tracker](https://github.com/stamparm/maltrail/issues).

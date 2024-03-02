@@ -65,6 +65,14 @@ References:
 - https://malpedia.caad.fkie.fraunhofer.de/details/win.havoc
 - https://www.criticalstart.com/new-framework-raising-havoc/
 
+### Interactsh [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Interactsh is an open-source tool for detecting out-of-band interactions. It is a tool designed to detect vulnerabilities that cause external interactions.
+
+References:
+
+- https://github.com/projectdiscovery/interactsh
+
 ### Khepri (Khepri C2) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Khepri is a free, open source, cross platform agent and post-exploiton tool written in Golang and C++.

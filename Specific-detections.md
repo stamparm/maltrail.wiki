@@ -6,6 +6,14 @@ References:
 
 - https://twitter.com/FalconFeedsio/status/1665690661377691649
 
+### Asset Reconnaissance Lighthouse (ARL) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+The Asset Reconnaissance Lighthouse is designed to quickly detect Internet assets associated with targets and build a basic asset information database. Assist security teams or penetration testers to effectively detect and retrieve assets, continuously detect asset risks from an attacker's perspective, help users gain insight into asset dynamics, grasp security protection weaknesses and quickly converge the attack surface.
+
+References:
+
+- https://tophanttechnology.github.io/ARL-doc/
+
 ### Brute Ratel C4 (BRc4) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Brute Ratel C4 (BRc4) is the newest red-teaming and adversarial attack simulation tool. It can not only emulate different stages of an attacker killchain, but also provide a systematic timeline and graph for each of the attacks executed to help the Security Operations Team validate the attacks and improve the internal defensive mechanisms. Instead, this tool is uniquely dangerous in that it was specifically designed to avoid detection by endpoint detection and response (EDR) and antivirus (AV) capabilities.

@@ -1,4 +1,5 @@
-## Ubuntu/Debian Server using Apache: sudo apt-get install certbot python3-certbot-apache -y
+## Ubuntu/Debian Server using Apache: 
+sudo apt-get install certbot python3-certbot-apache -y
 
 # maltrail.conf enable SSL
 USE_SSL true

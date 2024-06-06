@@ -6,7 +6,7 @@ Also, please, take a couple of minutes to learn [Maltrail detection nuances](htt
 
 ![image](https://github.com/stamparm/maltrail/assets/7167300/1fb253c4-ddd7-492f-8a41-77cfaa15a4ba)
 
-This example is based on paragraph 1 [Maltrail detection nuances](https://github.com/stamparm/maltrail/wiki/Maltrail-detection-nuances).
+This example is based on paragraph 1 of [Maltrail detection nuances](https://github.com/stamparm/maltrail/wiki/Maltrail-detection-nuances).
 
 How to read/interpretate: there are two detections in Maltrail: explicit for ```cdn.sovber.shop``` and for its parent domain ```sovber.shop``` .
 
@@ -22,7 +22,7 @@ Maltrail ```IP:port``` detection for various types of malware on one single IP:
 
 - Example 3:
 
-In case of ```http://``` detection Validin would display it as ```Scheme: http://```:
+In case of ```http://``` detection Validin would display it as ```Scheme: http```:
 
 ![image](https://github.com/stamparm/maltrail/assets/7167300/b2afffa8-cc86-4a0f-95ce-80b2db356f27)
 

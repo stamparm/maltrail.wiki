@@ -26,7 +26,7 @@ In case of ```http://``` detection Validin would display it as ```Scheme: http:/
 
 ![image](https://github.com/stamparm/maltrail/assets/7167300/b2afffa8-cc86-4a0f-95ce-80b2db356f27)
 
-- Example 4: This example shows how Threat Hunting and DNS Enrichment Platform displays Maltrail full-path detections for legit compromised sites.
+- Example 4: This example shows how Validin Threat Hunting and DNS Enrichment Platform displays Maltrail full-path detections for legit compromised sites.
 
 Let's see the [https://x.com/1ZRR4H/status/1797809897800687796](report). As one can see, there are legit compromised domains are listed. And detection just for domain is incorrect by default, because domain is not malicious itself. Full-path detection is the single way how to keep suchlike cases.
 

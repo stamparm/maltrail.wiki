@@ -36,4 +36,4 @@ Validin Threat Hunting and DNS Enrichment Platform uses ```Path``` sign to displ
 
 ![GPSwtKOW0AA5DFC](https://github.com/stamparm/maltrail/assets/7167300/3c48c21a-d69b-40b5-9f0f-982776b95ea3)
 
-How to read/interpretate: ```dsestimation.com``` domain is clean/legit domain, but path ```dsestimation.com/wp-content/uploads/2015/10/``` was in use by malware attack.
+How to read/interpretate: ```dsestimation.com``` domain is a clean/legit one, but path ```dsestimation.com/wp-content/uploads/2015/10/``` was in use by malware attack.

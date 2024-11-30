@@ -290,7 +290,7 @@ Generic detection (SDrop ==> script dropper) for cases, when downloaded script p
 
 ### SLoad [![high](https://img.shields.io/badge/high-red.svg)]()
 
-Generic detection (SLoad ==> script loader) for cases, when script payload is downloaded from some resource (compromised legit site or explcit malcious site). Initially, due to [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/details/ps1.sload) information, "_sLoad is a PowerShell downloader that most frequently delivers Ramnit banker and includes noteworthy reconnaissance features. The malware gathers information about the infected system including a list of running processes, the presence of Outlook, and the presence of Citrix-related files. sLoad can also take screenshots and check the DNS cache for specific domains (e.g., targeted banks), as well as load external binaries._". But later '**sload**' verdict got more generic meaning: any script downloader, which delivers any malicious payload. Maltrail uses generic maeaning for '**sload**' verdict.
+Due to [Malpedia](https://malpedia.caad.fkie.fraunhofer.de/details/ps1.sload) information, "_sLoad is a PowerShell downloader that most frequently delivers Ramnit banker and includes noteworthy reconnaissance features. The malware gathers information about the infected system including a list of running processes, the presence of Outlook, and the presence of Citrix-related files. sLoad can also take screenshots and check the DNS cache for specific domains (e.g., targeted banks), as well as load external binaries._".
 
 ### Sinkhole [![high](https://img.shields.io/badge/high-red.svg)]()
 

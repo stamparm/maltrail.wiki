@@ -121,6 +121,14 @@ Malicious campaign abusing push notifications to impact systems with malfeasant 
 References:
 - https://www.indelible.global/post/pushbug-uncovering-widespread-push-notification-rfc-8030-abuse-in-the-wild
 
+### Pyramid C2 [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Pyramid is an open-source post-exploitation server designed to evade endpoint detection and response (EDR) tools using Python's legitimate presence in many environments. The tool uses a Python-based HTTP/S server capable of delivering files, which acts as a command-and-control server for offensive/malicious operations.
+
+References:
+- https://github.com/naksyn/Pyramid
+- https://hunt.io/blog/tracking-pyramid-c2-identifying-post-exploitation-servers
+
 ### Python BYOB [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Python BYOB (Build Your Own Botnet) is an open-source project, that provides a library of packages and modules which provide a basic framework for testing the limits of security assets capacity for local network defense.

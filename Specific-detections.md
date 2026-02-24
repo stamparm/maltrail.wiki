@@ -201,6 +201,14 @@ References:
 
 - https://github.com/tdragon6/Supershell/blob/main/README_EN.md
 
+### CyberStrikeAI [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+CyberStrikeAI is an AI-native security testing platform built in Go. It integrates 100+ security tools, an intelligent orchestration engine, role-based testing with predefined security roles, a skills system with specialized testing skills, and comprehensive lifecycle management capabilities. Through native MCP protocol and AI agents, it enables end-to-end automation from conversational commands to vulnerability discovery, attack-chain analysis, knowledge retrieval, and result visualization—delivering an auditable, traceable, and collaborative testing environment for security teams.
+
+References:
+
+- https://github.com/Ed1s0nZ/CyberStrikeAI/blob/main/README.md
+
 ### Viper [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Viper is a graphical intranet penetration tool, which modularizes and weaponizes the tactics and technologies commonly used in the process of Intranet penetration. It integrates basic functions such as bypass anti-virus software, intranet tunnel, file management, command line and so on.

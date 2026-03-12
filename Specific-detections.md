@@ -122,6 +122,14 @@ References:
 
 - https://github.com/chvancooten/NimPlant
 
+### PSRansom [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+PSRansom is a PowerShell Ransomware Simulator with C2 Server capabilities. This tool helps you simulate encryption process of a generic ransomware in any system on any system with PowerShell installed on it. Thanks to the integrated C2 server, you can exfiltrate files and receive client information via HTTP.
+
+References:
+
+- https://github.com/JoelGMSec/PSRansom
+
 ### Pushbug [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Malicious campaign abusing push notifications to impact systems with malfeasant push notifications. This activity to date represents a type of social engineering, bypassing many security controls and potentially obtaining persistence by installing a service worker in the browser.

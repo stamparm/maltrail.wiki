@@ -106,6 +106,14 @@ References:
 
 - https://github.com/its-a-feature/Mythic
 
+### Nexus C2 (Nexus Listener) [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+NEXUS Listener V3 is a malicious tool (framework) used in automated credential-harvesting campaigns. It is deployed by threat actors after exploiting vulnerabilities in web applications, specifically targeting Next.js deployments to steal sensitive data.
+
+References:
+
+- https://blog.talosintelligence.com/uat-10608-inside-a-large-scale-automated-credential-harvesting-operation-targeting-web-applications/
+
 ### Nighthawk [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Nighthawk is an advanced C2 framework intended for red-team operations through commercial licensing. Leaked versions of Nighthawk are being used by attributed threat actors in the wild. The tool has a robust list of configurable evasion techniques that are referenced as “opsec” functions throughout its code.

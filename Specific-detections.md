@@ -98,6 +98,14 @@ References:
 - https://github.com/geemion/Khepri
 - https://www.virustotal.com/gui/file/21457a89317e4c6b8aaee5e461a6b4e444c736243d550efd0e681eda05b97007/detection
 
+### Medusa C2 [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
+
+Medusa is a cross-platform C2 agent compatible with Python 2.7 and 3.8, compatible with [Mythic](https://github.com/stamparm/maltrail/wiki/Specific-detections#mythic-).
+
+References:
+
+- https://github.com/MythicAgents/Medusa
+
 ### Mythic [![medium](https://img.shields.io/badge/medium-yellow.svg)]()
 
 Mythic is a collaborative, multi-platform, framework. It's designed to provide a collaborative and user friendly interface for operators, managers, and reporting throughout red teaming.

@@ -33,7 +33,7 @@ Options:
   -h, --help         show this help message and exit
   -c config_file     configuration file (default: 'maltrail.conf')
   -r pcap_file       pcap file for offline analysis
-  -p plugins         plugin(s) to be used per event
+  -p plugins         plugin(s) to be used per event (**dropped in Maltrail 3.0**)
   -q, --quiet        turn off regular output
   --console          print events to console
   --offline          disable (online) trail updates
@@ -49,7 +49,7 @@ Most interesting parameters are:
 
 ```-r```: this parameter allows to perform offline analysis of external ```.pcap``` files for matches of detection patterns for malicious entries (trails). Example of suchlike analysis can be found [here](https://github.com/stamparm/maltrail/wiki/Miscellaneous#2-offline-analisys-of-pcap-files).
 
-```-p```: this parameter allows to use external plugins for sensor's work. Plugins are avaliable in ```/maltrail/tree/master/plugins```.
+(**dropped in Maltrail 3.0**) ```-p```: this parameter allows to use external plugins for sensor's work. Plugins are avaliable in ```/maltrail/tree/master/plugins```.
 
 - Example of applying Maltrail's ```strings``` plugin in real time : https://twitter.com/seguridadyredes/status/1100124158384586753
 

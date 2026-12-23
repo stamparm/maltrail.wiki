@@ -45,7 +45,7 @@ Correct way to add the trail to Maltrail:
 
 ![Correct way of detection for domain:port](https://user-images.githubusercontent.com/7167300/193452854-6f2531d2-a5f3-4ce9-9d78-520eb6fb450b.png)
 
-Also would be useful to switch ```CHECK_HOST_DOMAINS``` option to ```true``` value in ```/maltrail.conf``` file. When ```true``` this option checks values in Host header (along with standard non-HTTP checks) for malicious DNS trails. Downside: this can increase the number of events in Maltrail's logs. See ```Example 3``` section of [Maltrail detection nuances](https://github.com/stamparm/maltrail/wiki/Maltrail-detection-nuances) article for details and [customer's request](https://github.com/stamparm/maltrail/issues/19113) for extending of URL-match.
+The ```CHECK_HOST_DOMAINS``` setting is on by default since Maltrail 4.0, before that it has to be switched to ```true``` in ```/etc/maltrail.conf```. When ```true``` this option checks values in Host header (along with standard non-HTTP checks) for malicious DNS trails. Downside: this can increase the number of events in Maltrail's logs. See ```Example 3``` section of [Maltrail detection nuances](https://github.com/stamparm/maltrail/wiki/Maltrail-detection-nuances) article for details and [customer's request](https://github.com/stamparm/maltrail/issues/19113) for extending of URL-match.
 
 3. **Detection for IP and/or IP:port case**
 

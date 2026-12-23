@@ -8,7 +8,7 @@ For example, ```/?refresh=30``` is given and Maltrail web-page will be automatic
 
 ## 2. Table page change with keyboard
 
-By pressing left or right keys on the keyboard, users can easily switch from one table page to another, without a need to use the mouse.
+By pressing left or right keys on the keyboard, users can easily switch from one table page to another, without a need to use the mouse. Up and down select a row and Enter opens it. Press `?` for the list of all shortcuts.
 
 ## 3. Tags
 
@@ -18,20 +18,14 @@ _Summary_: Tags mechanism allows users to define specific notes for trails to bu
 
 _Note_: When creating a tag or set of tags, use alphanumeric characters.
 
-- To create a new tag or set of tags, do:
+1) In Maltrail GUI move the mouse to a row and press ```+tag```, or open the threat and use **Tags & note**.
+2) Write the tag and press Enter.
 
-1) In Maltrail GUI move the mouse to ```tags``` column.
-2) Press left-mouse button inside a desired cell.
-3) Write the text you need.
-4) Finish tag creation by pressing Enter or by clicking somewhere else on the page.
-
-- To create a set of tags, repeat 1)-4) by a number of tags you need for the current trail: 
-
-![](https://user-images.githubusercontent.com/7167300/109404506-723f1680-796f-11eb-94ca-853105f388e0.jpg)
+Repeat it for as many tags as you need.
 
 ### 3.2. Deletion
 
-To delete a target tag, move the mouse on it and press middle-mouse button/mouse-wheel.
+Press the small cross on the tag.
 
 ### 3.3. Modification
 
@@ -50,17 +44,22 @@ In this example, has clicked in series ```tag1```, ```tag2```, and ```tag_3``` r
 To report false positive detection to developers one can do in several ways:
 
 1) By creating an [Issue](https://github.com/stamparm/maltrail/issues) with a brief description of why Maltrail detection incorrect is.
-2) By creating a [Pull request](https://github.com/stamparm/maltrail/pulls) with patch and a brief description why Maltrail detection incorrect is.
-3) By right-mouse click inside the GUI on a respective line and choosing `Report false positive` option. Details will be sent to Maltrail developers for additional analysis.
+2) By creating a [Pull request](https://github.com/stamparm/trails/pulls) with patch and a brief description why Maltrail detection incorrect is.
 
-![](https://user-images.githubusercontent.com/7167300/109492815-33ef4780-7a94-11eb-8dd6-390964a552cb.png)
+A false positive can also be marked as such for yourself: do right-mouse click on the line and choose `False positive`. `Whitelist trail` in the same menu hides it from now on.
 
 ## 5. Hide specific threat
 
-In case, if you want to hide a threat from the detection list, do right-mouse click on a respective line and choose `Hide threat` option.
+In case, if you want to hide a threat from the detection list, do right-mouse click on a respective line and choose `Hide this threat` option.
 
-![](https://user-images.githubusercontent.com/7167300/109492451-b1ff1e80-7a93-11eb-8c1e-ae667399d408.png)
+The line above the table then says how many threats are hidden. Press **show** there to see them, or **clear** to revert all hidings.
 
-To revert hidings, one should do **Tools** -> **Flush local storage**:
+## 6. Find out who else contacted it
 
-![](https://user-images.githubusercontent.com/7167300/111150334-a254ff00-8596-11eb-88ca-4781c8cf218e.png)
+Open a threat. **Devices that contacted it** lists every device that contacted the same name or address, with the first and the last time, also from before it was listed (Maltrail 4.0).
+
+**Retro-hunt** (or the `h` key) answers the same for any domain or address, and searches all logged days for it.
+
+## 7. Check that detection works
+
+Press **Test detection** in the **Sensors** window of the menu (Maltrail 4.0). It asks for a harmless name that is on the list of trails and waits for its event.

@@ -18,7 +18,7 @@
 
 **Q4**: What OS does Maltrail support?
 
-- **A4**: Maltrail is written in Python, so it should be portable to any OS. Nevertheless, Maltrail has been originally written for Linux systems, while recently ported to *BSD systems.
+- **A4**: Linux, on both x86 and ARM (a Raspberry Pi is enough for a home network), FreeBSD and macOS with the installer script, and Windows for the sensor. There is a Docker image too. See [Installation](https://github.com/stamparm/maltrail#installation).
 
 
 
@@ -34,6 +34,18 @@
 
 
 
-**Q7**: I see an error message ```SystemError: PY_SSIZE_T_CLEAN macro must be defined for '#' formats```, when Maltrail sensor is getting started. How to fix it?
+**Q7**: I still use a Maltrail with `sensor.py` and see errors about `pcapy`. How can I fix it?
 
-- **A7**: Looks like you use ```pcapy``` lib instead of ```pcapy-ng``` ([Issue](https://github.com/stamparm/maltrail/issues/19242)). Using of ```pcapy``` lib instead of ```pcapy-ng``` can lead to incorrect work of Maltrail, especially on **Python 3.x** environments ([Examples](https://github.com/stamparm/maltrail/issues?q=label%3Apcapy-ng-related+is%3Aclosed)). Also be sure, that you use the actual version of Maltrail, downloaded from its [Git repo](https://github.com/stamparm/maltrail): actual Maltrail verions contain the handler, which should output ```[!] seems that you are not using pcapy-ng (https://pypi.org/project/pcapy-ng/)``` message to console, when sensor starts with ```pcapy``` lib instead of ```pcapy-ng```. Uninstall ```pcapy``` lib with ```pip3 uninstall pcapy``` command, install ```pcapy-ng``` lib with ```pip3 install pcapy-ng``` command and then start Maltrail sensor again. Everything should work OK now. Otherwise, put the bug-report to [Maltrail's Issue Tracker](https://github.com/stamparm/maltrail/issues).
+- **A7**: Upgrade. Since version 3.0 the sensor is a single program that needs neither Python nor `pcapy`. Run the [installer](https://github.com/stamparm/maltrail#installation) again, your events and settings stay.
+
+
+
+**Q8**: There are no events. Does my Maltrail work?
+
+- **A8**: Run `sudo maltrail test`, or press **Test detection** in the **Sensors** window of the dashboard (Maltrail 4.0). It asks for a harmless name that is on the list of trails and waits for its event. When nothing arrives it says why. `sudo maltrail doctor` checks the rest of the installation.
+
+
+
+**Q9**: I forgot my password. What now?
+
+- **A9**: On the machine Maltrail runs on, `sudo maltrail user password NAME` sets a new one (Maltrail 4.0). More such cases are in [I locked myself out](https://github.com/stamparm/maltrail/blob/master/docs/command-line.md#i-locked-myself-out).

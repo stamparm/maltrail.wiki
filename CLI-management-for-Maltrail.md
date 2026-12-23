@@ -1,58 +1,42 @@
-Usually, command line interface (CLI) is needed to get Maltrail's modules (sensor and server) started: ```python sensor.py``` and ```python server.py``` respectively.
+Maltrail has three commands: `maltrail` for managing an installation, `maltrail-sensor` for the sensor and `server.py` for the server. An installed Maltrail starts the last two by itself, so on most days `maltrail` is the only one you need.
 
-But sometimes user/admin may ask himself: ```Can I start Maltrail with some parameteres, which would change its default behaviour?```.
+## maltrail
 
-And the answer is here: ```Yes, sure!```. Both of basic Maltrail's modules support CLI management.
-
-## Maltrail server
-
-Server part of Maltrail is just a reciever/collector of events from sensor(s) and a tool for displaying of collected events. So, basicly, there is not many parameters to have. Main one is ```-c```, that allows to define path to ```maltrail.conf``` configuration file, if it is not by its default place (Maltrail directory).
+New in Maltrail 4.0. It does everything the **Settings** page of the dashboard does, and it works when the server does not run. Use it with `sudo` on an installed machine.
 
 ```
-Maltrail (server) #v0.44 {https://maltrail.github.io}
-
-Usage: server.py [options]
-
-Options:
-  --version       show program's version number and exit
-  -h, --help      show this help message and exit
-  -c config_file  configuration file (default: 'maltrail.conf')
+sudo maltrail setup                    print the link for creating the first admin
+sudo maltrail settings                 every setting with its value
+sudo maltrail set HTTP_PORT 8339       change one
+sudo maltrail undo                     back to the settings before the last change
+sudo maltrail trails update            update the trails now
+sudo maltrail who evil.example         which devices contacted this name or address, and when
+sudo maltrail test                     is anything detected?
+sudo maltrail doctor                   check the installation
+sudo maltrail help                     all commands
 ```
+
+[The command line](https://github.com/stamparm/maltrail/blob/master/docs/command-line.md) explains all of them, and [All settings](https://github.com/stamparm/maltrail/blob/master/docs/settings.md) lists every setting.
+
+Maltrail 3.x has no such command. Its settings are in `/etc/maltrail.conf`, under the same names.
 
 ## Maltrail sensor
 
-Pretty another deal is Maltrail sensor. This module is responsible for parsing network traffic for matches of detection patterns for malicious entries (trails). And this means, that sensor should have more wide row of parameteres it could run with.  
+The sensor reads the network traffic and compares it with the trails. An installed Maltrail runs it as a service, by hand it is `sudo maltrail-sensor`.
 
-```
-Maltrail (sensor) #v0.44 {https://maltrail.github.io}
+| Option | What it does |
+| --- | --- |
+| `-c CONFIG_FILE` | use this configuration file |
+| `-r PCAP_FILE` | analyse a `.pcap` file instead of the network. Several files are separated with commas |
+| `-q`, `--quiet` | no regular output |
+| `--console` | print the events to the terminal |
+| `--offline` | do not update the trails |
+| `--debug` | print events and debug messages |
+| `-T`, `--test-config` | check the settings, the trails and the permissions, then exit |
+| `--timestamps SOURCE` | with `-r`: `pcap` (the default) uses the times in the file, `wallclock` the current time |
 
-Usage: sensor.py [options]
+They can be combined. An example with a `.pcap` file is in [Miscellaneous](https://github.com/stamparm/maltrail/wiki/Miscellaneous#3-offline-analysis-of-pcap-files).
 
-Options:
-  --version          show program's version number and exit
-  -h, --help         show this help message and exit
-  -c config_file     configuration file (default: 'maltrail.conf')
-  -r pcap_file       pcap file for offline analysis
-  -p plugins         plugin(s) to be used per event (**dropped in Maltrail 3.0**)
-  -q, --quiet        turn off regular output
-  --console          print events to console
-  --offline          disable (online) trail updates
-```
+## Maltrail server
 
-Most interesting parameters are:
-
-```--offline```: in this mode sensor will work with its static trails only, without fetching onilne updates for its feeds of public lists.
-
-```--console```: in this mode sensor will print its output to console instead of web-GUI. Can be useful for servers, where window managers (KDE, GNOME, XFCE etc) are not in use or even absent at all.
-
-```-q, --quiet```: in this mode sensor will supress regular output (e.g. process of fetching onilne updates/feeds).
-
-```-r```: this parameter allows to perform offline analysis of external ```.pcap``` files for matches of detection patterns for malicious entries (trails). Example of suchlike analysis can be found [here](https://github.com/stamparm/maltrail/wiki/Miscellaneous#2-offline-analisys-of-pcap-files).
-
-(**dropped in Maltrail 3.0**) ```-p```: this parameter allows to use external plugins for sensor's work. Plugins are avaliable in ```/maltrail/tree/master/plugins```.
-
-- Example of applying Maltrail's ```strings``` plugin in real time : https://twitter.com/seguridadyredes/status/1100124158384586753
-
-```-c```, that allows to define path to ```maltrail.conf``` configuration file, if it is not by its default place (Maltrail directory).
-
-**Note**: Parameters ```-c``` , ```-p```,  ```-q, --quiet```, ```-r```, ```--console```, ```--offline``` can be used simultaneously.
+The server collects the events of the sensors and shows them in the dashboard. It is started with `python3 server.py` in `/opt/maltrail` and takes `-c CONFIG_FILE` too.

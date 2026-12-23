@@ -34,7 +34,7 @@ Here we have explicit detection by generic pattern -- ```/js/mage/cookies.js``` 
 
 - Example 4:
 
-Detection with ```CHECK_HOST_DOMAINS true``` option in ```[Sensor]``` of ```/maltrail.conf``` file.
+Detection with ```CHECK_HOST_DOMAINS true``` setting. It is on by default since Maltrail 4.0, before that it is in ```/etc/maltrail.conf```.
 
 ![](https://user-images.githubusercontent.com/7167300/191969549-a478e6b4-3b7e-44c1-9109-613f57dc8d94.jpg)
 

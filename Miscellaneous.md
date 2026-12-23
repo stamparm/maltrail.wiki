@@ -4,9 +4,10 @@ Basically, Maltrail is designed as an Intrusion Detection System (IDS). This mea
 
 Nevertheless, Maltrail provides a mechanism, which allows it to be used as an Intrusion Prevention System (IPS) too.
 
-In `[Server]` section of configuration file `maltrail.conf` user can find option `FAIL2BAN_REGEX`.
+The server gives out today's attackers as a plain list of IP addresses at `/fail2ban`. Two settings decide what is on it and who gets it. They are in the dashboard's **Settings** in Maltrail 4.0, and in `/etc/maltrail.conf` before that:
 
-This option contains the regular expression (e.g. ```attacker|reputation|potential[^"]*(web scan|directory traversal|injection|remote code|iot-malware download|spammer|mass scanner```) to be used in `/fail2ban` web calls for extraction of today's attacker source IPs.
+- `FAIL2BAN_REGEX` says which events make a source an attacker. The default covers known attackers, web scans, injections and mass scanners.
+- `FAIL2BAN_ALLOWLIST` says who may ask for the list. The default is this machine and private networks.
 
 This allows the usage of IP blocking mechanisms (e.g. `fail2ban`, `iptables` or `ipset`) by periodic pulling of blacklisted IP addresses from a remote location.
 
@@ -16,7 +17,7 @@ This allows the usage of IP blocking mechanisms (e.g. `fail2ban`, `iptables` or 
 ipset -q flush maltrail
 ipset -q create maltrail hash:net
 for ip in $(curl http://127.0.0.1:8338/fail2ban 2>/dev/null | grep -P '^[0-9.]+$'); do ipset add maltrail $ip; done
-iptables -I INPUT -m set --match-set maltrail src -j DROP
+iptables -C INPUT -m set --match-set maltrail src -j DROP 2>/dev/null || iptables -I INPUT -m set --match-set maltrail src -j DROP
 ```
 
 Save this script as, for example, as ```/opt/maltrail/maltrail-ips.sh``` and make it executable by ```chmod +x /opt/maltrail/maltrail-ips.sh``` command.
@@ -24,7 +25,7 @@ Save this script as, for example, as ```/opt/maltrail/maltrail-ips.sh``` and mak
 This script could be run as a root cronjob on a minute basis:
 
 1. Open bash-shell terminal and do `sudo crontab -eu root` command.
-2. Put ```* * * * * root /opt/maltrail/maltrail-ips.sh``` and save current configuration for ```crontab``` file.
+2. Put ```* * * * * /opt/maltrail/maltrail-ips.sh``` and save current configuration for ```crontab``` file.
 
 ```systemd-way``` for periodical run of ```/opt/maltrail/maltrail-ips.sh``` described [here](https://github.com/MikhailKasimov/systemd-based-maltrail-ips-mechanism).
 
@@ -39,22 +40,21 @@ _Task_: To build centralized log collecting from all client machines with Maltra
 
 _Solution_:
 
-- On server side ```192.168.10.1``` do:
+- On server side ```192.168.10.1```:
 
-1) In ```[Server]``` section of ```/maltrail.conf``` configuration file activate option ```UDP_PORT 8337``` by removing commenting sign ```#``` and set default ```#UDP_ADDRESS 0.0.0.0``` parameter to ```UDP_ADDRESS 192.168.10.1```.
-2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail server with ```python server.py``` command.
+```
+sudo maltrail set UDP_ADDRESS 192.168.10.1
+```
 
-- On client side ```192.168.10.2```, ```192.168.10.3``` and ```192.168.10.4``` do:
+- On client side ```192.168.10.2```, ```192.168.10.3``` and ```192.168.10.4```:
 
-1) In ```[Sensor]``` section of ```/maltrail.conf``` configuration file activate ```LOG_SERVER 192.168.10.1:8337``` option.
-2) Save changes in ```/maltrail.conf``` configuration file and (re-)run Maltrail sensor with ```python sensor.py``` command on each machine.
+```
+sudo maltrail set LOG_SERVER 192.168.10.1:8337
+```
 
-![](https://user-images.githubusercontent.com/7167300/170795427-8989dafc-e2f6-4923-b81c-a2f1af19d0d5.png)
+They take the change over within a few seconds. The sensors appear in the **Sensors** window of the dashboard within a few minutes. Set the same `LOG_SERVER_SECRET` on all four machines, so nobody else can send events to your server.
 
-**Note**: Please, be aware, that only one line of respective parameter works. Two and more lines of the same parameter won't work:
-
-![](https://user-images.githubusercontent.com/7167300/170284830-a809111f-d4d5-4f9e-8db8-2213b1f1458e.png)
-
+In Maltrail 3.x the same settings are in `/etc/maltrail.conf`. There `UDP_PORT 8337` has to be activated on the server too, and the services restarted: `sudo systemctl restart maltrail-server` or `maltrail-sensor`.
 
 ## 3. Offline analysis of ```.pcap``` files
 
@@ -72,7 +72,7 @@ To get results of checking Maltrail is able to output them in web-GUI and/or ter
 
 * **Sensor web-GUI output**
 
-a) Run ```sudo python3 sensor.py --offline -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
+a) Run ```sudo maltrail-sensor --offline -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
 
 ![Web-GUI output for pcap file analisys](https://user-images.githubusercontent.com/7167300/164889333-c15182d5-e610-4e7f-af35-8ea643c05396.png)
 
@@ -80,7 +80,7 @@ As one can see, Maltrail successfully has found ```Remcos RAT``` control centre 
 
 * **Sensor terminal console output**
 
-b) Run ```sudo python3 sensor.py --offline --console -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
+b) Run ```sudo maltrail-sensor --offline --console -r /home/k_mikhail/2017-12-22-malspam-pushing-RemcosRAT.pcap```
 
 ![Terminal console output for pcap file analisys](https://user-images.githubusercontent.com/7167300/164774293-8d9b2068-306c-4b28-a1bd-3e770e23afe8.png)
 

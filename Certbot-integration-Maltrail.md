@@ -1,22 +1,32 @@
-## Ubuntu/Debian Server using Apache: 
-sudo apt-get install certbot python3-certbot-apache -y
+A certificate from [Let's Encrypt](https://letsencrypt.org) for the Maltrail dashboard, on Debian or Ubuntu. The machine needs a public name, here `maltrail.example.com`, and port 80 has to be reachable while the certificate is made.
 
-# maltrail.conf enable SSL
-USE_SSL true
+## 1. Get the certificate
 
-## Terminal command:
+```
+sudo apt-get install certbot
+sudo certbot certonly --standalone -d maltrail.example.com
+```
 
-cd /opt/maltrail/misc
+## 2. Give it to Maltrail
 
-root@myserver:/opt/maltrail/misc#
+Maltrail reads the certificate and its key from one file. Save this as `/etc/letsencrypt/renewal-hooks/deploy/maltrail.sh`. Certbot runs it after every renewal:
 
-root@myserver:/opt/maltrail/misc# cat /etc/letsencrypt/live/myserver.com/cert.pem > server.pem && cat /etc/letsencrypt/live/myserver.com/privkey.pem > server.pem && cat /etc/letsencrypt/live/myserver.com/cert.pem >> server.pem
+```
+#!/bin/sh
+umask 077
+cd /etc/letsencrypt/live/maltrail.example.com || exit 1
+cat fullchain.pem privkey.pem > /root/maltrail.pem
+maltrail certificate /root/maltrail.pem
+```
 
-root@myserver:/opt/maltrail/misc# systemctl restart maltrail-sensor.service && systemctl restart maltrail-server.service
+Then make it executable, run it once and switch HTTPS on:
 
-# Cron Jobs as Root or for Super User use sudo
-cd /opt/maltrail/misc && sudo cat /etc/letsencrypt/live/myserver.com/cert.pem > server.pem && sudo cat /etc/letsencrypt/live/myserver.com/privkey.pem > server.pem && sudo cat /etc/letsencrypt/live/myserver.com/cert.pem >> server.pem
+```
+sudo chmod +x /etc/letsencrypt/renewal-hooks/deploy/maltrail.sh
+sudo /etc/letsencrypt/renewal-hooks/deploy/maltrail.sh
+sudo maltrail set USE_SSL true
+```
 
-# Dev. info:
-[MalTrail info](https://github.com/stamparm/maltrail)
+`maltrail certificate` is new in Maltrail 4.0. In 3.x put `USE_SSL true` and `SSL_PEM` with the path of the file into `/etc/maltrail.conf`. The user `maltrail` has to be able to read that file, and `sudo systemctl restart maltrail-server` takes it over.
 
+With a web server in front of Maltrail you do not need any of this, see [Behind a reverse proxy](https://github.com/stamparm/maltrail/blob/master/docs/reverse-proxy.md).
